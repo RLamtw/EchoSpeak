@@ -45,7 +45,7 @@ window.bookDataComplete = {
         {
           "id": "preface-p8",
           "de": "\"Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken. Nehmet auf euch mein Joch und lernet von mir; denn ich bin sanftmütig und von Herzen demütig; so werdet ihr Ruhe finden für eure Seelen. Denn mein Joch ist sanft und meine Last ist leicht\" (Matth. 11,28H.).",
-          "zh": "「凡勞苦擔重擔的人可以到我這裏來，我就使你們得安息。我心裏柔和謙卑，你們當負我的軛，學我的樣式；這樣，你們心裏就必得享安息。因為我的軛是容易的，我的擔子是輕省的。」（太 11:28-30）"
+          "zh": "「凡勞苦擔重擔的人可以到我這裡來，我就使你們得安息。我心裡柔和謙卑，你們當負我的軛，學我的樣式；這樣，你們心裡就必得享安息。因為我的軛是容易的，我的擔子是輕省的。」（太 11:28-30）"
         }
       ]
     },
@@ -372,7 +372,7 @@ window.bookDataComplete = {
         {
           "id": "ch2-p15",
           "de": "Der Jünger selbst stellt sich zur Verfügung, hat aber damit auch das Recht, seine Bedingungen zu stellen. Es ist offenbar, daß in diesem Augenblick Nachfolge aufhört, Nachfolge zu sein. Sie wird zum menschlichen Programm 11, das ich mir einteile nach meinem Urteil, das ich rational und ethisch rechtfertigen kann. Dieser dritte also will nachfolgen, aber schon indem er es ausspricht, will er nicht mehr I nachfolgen. Er hebt durch sein Angebot selbst die Nachfolge 9 In den Vorlesungsmitschriften 1935 NL B 8 (4) \"Und 1936 NL B 9,5 (43) steht statt ,unwiderstehliche Gnade' der lateinische Ausdruck \"gratia irresistibilis\" , den Bonhoeffer für die Buchfassung übersetzt.",
-          "zh": "如此，跟隨就成了一件人性能夠理解與明白的事。先做這件事，再做那件事。一切都有其合理性與時間點。門徒將自己擺上，但也因此自認有權提出他的條件。顯然，在這一瞬間，跟隨就停止成為跟隨了。它成了一個人性規劃（註：相對於以神為中心，將修道或計畫視為特殊功德的作法），我可以根據自己的判斷來安排它，並在理性和倫理上為其合理化。因此，這第三個人雖然口頭說要跟隨，但在他説出口的同時，他已經不再想跟隨了。他藉由自己的自薦本身，取消了跟隨。"
+          "zh": "如此，跟隨就成了一件人性能夠理解與明白的事。先做這件事，再做那件事。一切都有其合理性與時間點。門徒將自己擺上，但也因此自認有權提出他的條件。顯然，在這一瞬間，跟隨就停止成為跟隨了。它成了一個人性規劃（註：相對於以神為中心，將修道或計畫視為特殊功德的作法），我可以根據自己的判斷來安排它，並在理性和倫理上為其合理化。因此，這第三個人雖然口頭說要跟隨，但在他說出口的同時，他已經不再想跟隨了。他藉由自己的自薦本身，取消了跟隨。"
         },
         {
           "id": "ch2-p16",
@@ -407,7 +407,7 @@ window.bookDataComplete = {
         {
           "id": "ch2-p22",
           "de": "Es muß die Situation geschaffen werden, in der Jesus der menschgewordene Gott geglaubt werden kann, die unmögliche Situation, in der alles auf eines gesetzt wird, nämlich auf das Wort Jesu. Petrus muß aus dem Schiff heraustreten auf das schwankende Wasserl4, um seine Ohnmacht und die Allmacht seines Herrn zu erfahren. Wäre er nicht herausgetreten, so hätte er nicht glauben gelernt. Die völlig unmögliche, ethisch schlechthin unverantwortliche Lage auf dem schwankenden Meer muß herausgestellt werden, damit geglaubt werden kann. Der Weg zum Glauben geht durch Jen Gehorsam gegen den Ruf Christi.",
-          "zh": "必須創造出一個能信靠耶穌這道成肉身之上帝的情境——這是一個將一切都押在耶穌話語上的、看似不可能的情境。彼得必須走出船外，踏在搖晃的水面上（馬太福音十四章29節），以體驗他自己的軟弱與他主的萬能。他若不走出來，就學不會信靠。那種在搖晃海面上完全不可能、在倫理上簡直是不負責任的處境必須被帶出來，信靠才得以可能。通往信心的道路，要通過對基督呼召的順服。"
+          "zh": "必須創造出一個能信靠耶穌這道成肉身之上帝的情境——這是一個將一切都押在耶穌話語上的、看似不可能的情境。彼得必須走出船外，踏在搖晃的水面上（馬太福音十四章29節），以體驗他自己的軟弱與他主的萬能。他若不走出來，就學不會信靠。那種在搖晃海面上完全不可能、在倫理上簡直是不負責任的處境必須被帶出來，信靠才得以可能。通往信心的道路，要透過對基督呼召的順服。"
         },
         {
           "id": "ch2-p23",
@@ -427,7 +427,7 @@ window.bookDataComplete = {
         {
           "id": "ch2-p26",
           "de": "Der I Gehorsam bleibt vom Glauben getrennt. Um der Rechtfertigung willen müssen ja Glaube und Gehorsam getrennt werden, aber diese Trennung darf niemals die Einheit beider aufheben, die darin liegt, daß Glaube nur im Gehorsam existiert, niemals ohne Gehorsam ist, daß Glaube nur in der Tat des Gehorsams Glaube ist. 15 Wohl irrtümlich statt: \"herzustellen\". Entsprechend im drittletzten Satz des vorigen Absatzes wohl irrtümlich \"herausgestellt\" statt: \"hergestellt\". D 16 Die zwei Sätze stehen erst in der Mitschrift vor::. 1936 NL :s 9,5 (43), im Anschluß an \"Reicher Jüngling\" (vgl. DBW 14, 562 Anm. 23): \"Nur der Glaubende ist gehorsam. (keine Verabsolutierung) Nur der Gehorsame glaubt.\" In Bonhoeffers Vorlesung \"Jüngste Theologie\" 1932/33 hat Ferenc Lehe! zu Emil Brunners Buch \"Das Gebot und die Ordnungen\" mitgeschrieben (NL Nachtrag 9, vgl.",
-          "zh": "順服依然與信心相分離。為了稱義 of 緣故，信心與順服固然必須被區分，但這種區分絕不能廢除兩者的統一性，這統一性在於：信心只存在於順服中，絕不能脫離順服而存在；信心唯獨在順服的行動中才是信心。（註：此處潘霍華引用了與艾米爾·布魯納的討論，強調「信心與順服是一體兩面」。）"
+          "zh": "順服依然與信心相分離。為了稱義的緣故，信心與順服固然必須被區分，但這種區分絕不能廢除兩者的統一性，這統一性在於：信心只存在於順服中，絕不能脫離順服而存在；信心唯獨在順服的行動中才是信心。（註：此處潘霍華引用了與艾米爾·布魯納的討論，強調「信心與順服是一體兩面」。）"
         },
         {
           "id": "ch2-p27",
@@ -542,22 +542,22 @@ window.bookDataComplete = {
         {
           "id": "ch2-p49",
           "de": "Nein, vielmehr wird er darauf verwiesen, daß sein Glaube kein Glaube ist, er wird aus der Verstrickung in sich selbst befreit. Er muß in die freie Luft der Entscheidung. So wird ihm der Ruf Jesu zum Glauben und zur Nachfolge neu hörbar gemacht. Damit stehen wir bereits mitten in der Geschichte vom reichen Jüngling. \"Und iehe, einer trat zu ihm und sprach: Guter Meister, was soll ich Gutes tun, daß ich das ewige Leben möge haben? Er aber sprach zu ihm: Was heißest du mich gut? Niemand ist gut denn der einige Gott. Willst du aber zum Leben eingehen, so halte die Gebote. Da sprach er zu ihm: Welche? Jesus aber sprach: ,Du sollst nicht töten; du sollst nicht ehebrechen; du sollst nicht stehlen; du sollst nicht falsch Zeugnis geben; ehre Vater und Mutter!' und: ,du sollst deinen Nächsten lieben wie dich selbst.' Da sprach der Jüngling zu ihm: Das habe ich alles gehalten von meiner Jugend auf; was fehlt mir noch?",
-          "zh": "少年人關於永生的提問是關於得救的提問，這無疑是唯一嚴肅的問題。但要把這個問題問得正確卻並不容易。這表現在：這個顯然是問出此問題的少年人，在根本上問的卻已經是另一個問題，事實上他在逃避這個問題。因為他是向「善的夫子」提問的。他想聽聽這位善的夫子、這位偉大教師對此問題的意見、建議與評判。他藉此表明了兩點：第一，他的提問對他至關重要，耶穌對此必須有重要的話說。第二，他固然期待這位善的夫子、偉大教師給予本質性的發表，卻不期待一個絕對具有約束力的神聖命令。對少年人而言，永生的問題成了一個他希望能與一位「善的夫子」探討與討論的問題。"
+          "zh": "不，反倒是他被指出：他的信心根本不是信心；他被從自我糾纏中釋放出來，必須進入抉擇的自由空氣裡。如此，耶穌呼召他進入信心與跟隨的呼聲，才重新變得清晰可聞。至此，我們已經處在少年財主的故事中心了：「看哪，有一個人來見耶穌，說：『夫子，我該做什麼善事才能得永生？』耶穌對他說：『你為什麼以善問我呢？只有一位是善的。你若要進入生命，就當遵守誡命。』他說：『什麼誡命？』耶穌說：『就是不可殺人；不可姦淫；不可偷盜；不可作假見證；當孝敬父母；又當愛人如己。』那少年人說：『這一切我都遵守了，還缺少什麼呢？』」（馬太福音十九章16-20節）"
         },
         {
           "id": "ch2-p50",
           "de": "Jesus 27 Mt 14,29. 60 Teil 1. 44 sprach zu ihm: Willst du vollkommen sein, so gehe hin, verkaufe was du hast, und gib's den Armen, so wirst du einen Schatz im Himmel haben; und komm und folge mir nach! Da der Jüngling das Wort hörte, ging er betrübt von ihm; denn er hatte viele Güter\" (Mtt. 19,16-22).28 Die Frage des Jünglings nach dem ewigen Leben ist die Frage nach dem Heil, sie ist die einzig ernste Frage schlechthin. Aber es ist nicht ieicht, diese Frage recht zu stellen. Das zeigt sich daran, daß der Jüngling, der doch offenbar diese I Frage meint, im Grunde schon eine ganz andere Frage stellt, ja daß er tatsächlich der Frage ausweicht.",
-          "zh": "「耶穌對他說：『你若願意作完全人，可去變賣你所有的，分給窮人，就必有財寶在天上；你還要來跟從我。』那少年人聽見這話，就憂憂愁愁地走了，因為他的產業很多。」（馬太福音十九章16-22節）少年人關於永生的提問是關於得救的提問，這無疑是唯一嚴肅的問題。但要把這個問題問得正確卻並不容易。這表現在：這個顯然是問出此問題的少年人，在根本上問的卻已經是另一個問題，事實上他在逃避這個問題。"
+          "zh": "「耶穌對他說：『你若願意作完全人，可去變賣你所有的，分給窮人，就必有財寶在天上；你還要來跟從我。』那少年人聽見這話，就憂憂愁愁地走了，因為他的產業很多。」（馬太福音十九章21-22節）少年人關於永生的提問是關於得救的提問，這無疑是唯一嚴肅的問題。但要把這個問題問得正確卻並不容易。這表現在：這個顯然是問出此問題的少年人，在根本上問的卻已經是另一個問題，事實上他在逃避這個問題。"
         },
         {
           "id": "ch2-p51",
           "de": "Er richtet nämlich seine Frage an den \"guten Meister\". Er will die Meinung, den Rat, das Urteil des guten Meisters, des großen Lehrers zu dieser Frage hören. Er gibt damit zweierlei zu erkennen: Erstens, ihm ist seine Frage von größter Wichtigkeit, Jesus muß zu ihr etwas Bedeutungsvolles zu sagen haben. Zweitens aber erwartet er von dem guten Meister, dem großen Lehrer wohl eine wesentliche Äußerung, aber doch nicht eine unbedingt verbindliche göttliche Weisung. Die Frage nach dem ewigen Leben ist dem Jüngling eine Frage, über die er mit einem \"guten Meister\" zu sprechen und zu diskutieren wünscht.",
-          "zh": "因為他是向「好的夫子」提問的。他想聽聽這位善的夫子、這位偉大教師對此問題之意見、建議與評判。他藉此表明了兩點：第一，他的提問對他至關重要，耶穌對此必須有重要的話說。第二，他固然期待這位善的夫子、偉大教師給予本質性的發表，卻不期待一個絕對具有約束力的神聖命令。對少年人而言，永生的問題成了一個他希望能與一位「好的夫子」探討與討論的問題。"
+          "zh": "因為他是向「善的夫子」提問的。他想聽聽這位善的夫子、這位偉大教師對此問題之意見、建議與評判。他藉此表明了兩點：第一，他的提問對他至關重要，耶穌對此必須有重要的話說。第二，他固然期待這位善的夫子、偉大教師給予本質性的發表，卻不期待一個絕對具有約束力的神聖命令。對少年人而言，永生的問題成了一個他希望能與一位「善的夫子」探討與討論的問題。"
         },
         {
           "id": "ch2-p52",
           "de": "Aber schon hier stellt sich ihm das Wort Jesu in den Weg: \"Was heißest du mich gut? Niemand ist gut denn der einige Gott.\" Die Frage hat schon sein Herz verraten. Er wollte mit einem guten Rabbi über das ewige Leben reden, jetzt bekommt er zu hören, daß er in Wahrheit mit dieser Frage nicht vor einem guten Meister, sondern vor Gott selbst steht. Er wird also keine Antwort vom Sohne Gottes empfangen, die etwas anderes wäre, als der klare Hinweis auf das Gebot des einigen Gottes. Er wird keine Antwort eines \"guten Meisters\" empfangen, die zu dem offenbaren Willen Gottes 28 Zu reicher Jüngling, Petrus, Situation vgl.",
-          "zh": "但就在此處，耶穌的話擋住了他的去路：「你為什麼稱我是好的？除了上帝一位之外，沒有一個是好的。」（和合本譯作「你為什麼以善問我呢？只有一位是善的」）這個問題已經洩露了他的心。他本想與一位好的拉比探討永生，現在他卻被告知，在真理中他的這個提問不是在一位好的夫子面前，而是在上帝自己面前。因此，他從上帝之子那裡不會得到別的回答，除了那對唯一上帝之誡命的清晰指示。他不會從一位「好的夫子」那裡得到一個在上帝顯明旨意之外還加上自身意見的回答。"
+          "zh": "但就在此處，耶穌的話擋住了他的去路：「你為什麼稱我是好的？除了上帝一位之外，沒有一個是好的。」（和合本譯作「你為什麼以善問我呢？只有一位是善的」）這個問題已經洩露了他的心。他本想與一位好的拉比探討永生，現在他卻被告知，在真理中他的這個提問不是在一位善的夫子面前，而是在上帝自己面前。因此，他從上帝之子那裡不會得到別的回答，除了那對唯一上帝之誡命的清晰指示。他不會從一位「善的夫子」那裡得到一個在上帝顯明旨意之外還加上自身意見的回答。"
         },
         {
           "id": "ch2-p53",
@@ -612,7 +612,7 @@ window.bookDataComplete = {
         {
           "id": "ch2-p63",
           "de": "Jesus erkennt, wie hoffnungslos sich der Jüngling verschlossen hat gegen das lebendige Wort Gottes, wie er mit ganzem Ernst, mit seinem ganzen Wesen wütet gegen das lebendige Gebot, gegen den schlichten Gehorsam. Er will dem Jüngling helfen, er liebte ihn. Darum gibt er ihm die letzte Antwort: \"Willst du vollkommen sein, so gehe hin, verkaufe, was du hast, und gib's den Armen, so wirst du einen Schatz im Himmel haben; und komm und folge mir nach!\" -Dreierlei ist in diesen Worten an den Jüngling zu beachten: Erstens, es ist jetzt Jesus selbst, der gebietet. Jesus, der eben noch den Jüngling von dem guten Meister an den allein guten Gott gewiesen hatte, nimmt nun selbst die Vollmacht in Anspruch, das letzte Wort und Gebot zu sagen.",
-          "zh": "耶穌看出這個少年人是如何絕望地對上帝活潑的話語封閉自己，他是如何以全部的嚴肅、用他的整個生命去對抗這活潑的誡命與單純的順服。耶穌想幫助這個少年人，祂愛他。因此，祂給了他最後的回答：「你若願意作完全人，可去變賣你所有的，分給窮人，就必有財寶在天上；你還要來跟從我！」——在這對少年人說的話中，有三點值得注意：第一，此時命令的是耶穌自己。剛才還將少年人從「好的夫子」引向「那唯一良善的上帝」的耶穌，如今自己宣稱擁有至高權柄，來說出最後的話語和命令。"
+          "zh": "耶穌看出這個少年人是如何絕望地對上帝活潑的話語封閉自己，他是如何以全部的嚴肅、用他的整個生命去對抗這活潑的誡命與單純的順服。耶穌想幫助這個少年人，祂愛他。因此，祂給了他最後的回答：「你若願意作完全人，可去變賣你所有的，分給窮人，就必有財寶在天上；你還要來跟從我！」——在這對少年人說的話中，有三點值得注意：第一，此時命令的是耶穌自己。剛才還將少年人從「善的夫子」引向「那唯一良善的上帝」的耶穌，如今自己宣稱擁有至高權柄，來說出最後的話語和命令。"
         },
         {
           "id": "ch2-p64",
@@ -632,7 +632,7 @@ window.bookDataComplete = {
         {
           "id": "ch2-p67",
           "de": "Aber sie ist -wohlgemerkt - I nicht identisch mit der Nachfolge selbst, sie ist nicht einmal der erste Schritt in der Nachfolge, sondern der Gehorsam, in dem Nachfolge erst wirklich werden kann. Erst soll der Jüngling hingehen, alles verkaufen und den Armen geben, und dann kommen und nachfolgen. Das Ziel ist die Nachfolge, der Weg in diesem Falle die 33 Luther übersetzt Röm 10,4 -Christus ist lEAOC; (VOIlOU) -mit ,,(des Gesetzes) Ende\", Bonhoeffer hingegen hier wie K. Barth, Römerbrief, 358, mit \"Ziel\". 50 Der Ruf in die Nachfolge 65 freiwillige Armut. Und das dritte: Jesus nimmt die Frage des Jünglings, was ihm noch fehle, auf: \"Willst du vollkommen sein, ...",
-          "zh": "然而——請注意——它本身並不等同於跟隨，它甚至不是跟隨的第一步，而是那使跟隨得以真正展開的順服。少年人必須先去變賣一切分給窮人，然後再來跟從。目標是跟隨，而在此情況下，道路則是自願的貧窮。第三點是：耶穌接過了少年人關於他還缺少什麼的提問：「你若願意作完全人...」"
+          "zh": "然而——請注意——它本身並不等同於跟隨，它甚至不是跟隨的第一步，而是那使跟隨得以真正展開的順服。少年人必須先去變賣一切分給窮人，然後再來跟從。目標是跟隨，而在此情況下，道路則是自願的貧窮。第三點是：耶穌接過了少年人關於他還缺少什麼的提問：「你若願意作完全人……」（馬太福音十九章21節）"
         },
         {
           "id": "ch2-p68",
@@ -642,12 +642,12 @@ window.bookDataComplete = {
         {
           "id": "ch2-p69",
           "de": "Der Jüngling suchte eine Antwort auf seine Frage. Die Antwort heißt: Jesus Christus. Der Jüngling wollte das Wort des guten Meisters hören, nun erkennt er, daß dieses Wort -der Mann, den er fragte, selbst ist. Der Jüngling steht vor Jesus, dem Sohne Gottes, die volle Begegnung ist da. Es gibt nur noch Ja oder Nein, Gehorsam oder Ungehorsam. Die Antwort des Jünglings ist Nein. Traurig ging der Jüngling davon, er sah sich enttäuscht, betrogen um seine Hoffnung, und er kann doch von seiner Vergangenheit nicht lassen. Er hatte viele Güter. Der Ruf in die Nachfolge bekommt auch hier keinen anderen Inhalt als Jesus Christus selbst, die Bindung an ihn, die Gemeinschaft mit ihm.",
-          "zh": "少年人尋找的是他問題的答案。而答案就是：耶穌基督。少年人想聽取這位好的夫子的話語，此時他認明，這話語正是他所詢問的這個人自己。少年人站在上帝之子耶穌面前，完全的相遇就在眼前。此時只剩下「是」或「否」、順服或不順從。少年人的回答是「不」。少年人憂憂愁愁地走了，他發現自己感到失望，他的盼望落空了，但他卻無法割捨他的過去。因為他的產業很多。在此處，跟隨的呼召同樣沒有別的內容，只有耶穌基督自己——與祂的緊密連結，與祂的團契相交。"
+          "zh": "少年人尋找的是他問題的答案。而答案就是：耶穌基督。少年人想聽取這位善的夫子的話語，此時他認明，這話語正是他所詢問的這個人自己。少年人站在上帝之子耶穌面前，完全的相遇就在眼前。此時只剩下「是」或「否」、順服或不順從。少年人的回答是「不」。少年人憂憂愁愁地走了，他發現自己感到失望，他的盼望落空了，但他卻無法割捨他的過去。因為他的產業很多。在此處，跟隨的呼召同樣沒有別的內容，只有耶穌基督自己——與祂的緊密連結，與祂的團契相交。"
         },
         {
           "id": "ch2-p70",
           "de": "Aber nicht schwärmerische Verehrung eines guten Meisters, sondern Gehorsam gegen den Sohn Gottes ist die Existenz des Nachfolgenden. I Diese Geschichte vom reichen Jüngling hat ihre gen aue Entsprechung in der Rahmenerzählung zum Gleichnis vom barmherzigen Samariter. \"Und iehe, da stand ein Schriftgelehrter auf, versuchte ihn und sprach: Meister, was muß ich tun, daß ich das ewige Leben ererbe? Er aber sprach zu ihm: Wie stehet im Gesetz geschrieben? Wie liesest du ?35 Er antwortete und sprach: ,Du sollst Gott, deinen Herrn, lieben von ganzem zweite Stufe. Drückt nur die Frage des Jünglings nochmals aus (gegen Katholizismus).\" D 35 Bonhoeffer hat in seinem \"Nestle\" hierzu notiert: \"Micha 6,8\". 66 Teil 1. 51 Herzen, von ganzer Seele, von allen Kräften und von ganzem Gemüte und deinen Nächsten als dich selbst. <36 Er aber sprach zu ihm: Du hast recht geantwortet.",
-          "zh": "然而，跟隨者的生存狀態，絕非對一位「好的夫子」抱持狂熱的崇拜，而是對上帝之子的順服。這段關於少年財主的故事，與「好撒馬利亞人」比喻的背景敘事有著精確的對應關係。「有一個律法師起來試探耶穌，說：『夫子！我該做什麼才可以承受永生？』耶穌對他說：『律法上寫的是什麼？你念的是怎樣呢？』他回答說：『你要盡心、盡性、盡力、盡意愛主——你的上帝；又要愛鄰舍如同自己。』耶穌說：『你回答的是。』」（路加福音十章25-28節）"
+          "zh": "然而，跟隨者的生存狀態，絕非對一位「善的夫子」抱持狂熱的崇拜，而是對上帝之子的順服。這段關於少年財主的故事，與「好撒馬利亞人」比喻的背景敘事有著精確的對應關係。「有一個律法師起來試探耶穌，說：『夫子！我該做什麼才可以承受永生？』耶穌對他說：『律法上寫的是什麼？你念的是怎樣呢？』他回答說：『你要盡心、盡性、盡力、盡意愛主——你的上帝；又要愛鄰舍如同自己。』耶穌說：『你回答的是。』」（路加福音十章25-28節）"
         },
         {
           "id": "ch2-p71",
@@ -657,7 +657,7 @@ window.bookDataComplete = {
         {
           "id": "ch2-p72",
           "de": "Es bleibt für ihn nur noch die Auskunft: Tue was du weißt, so wirst du leben. So ist ihm seine erste Position abgewonnen. Es folgt, abermals wie beim Jüngling, die Flucht in den ethischen Konflikt: Wer ist denn mein Nächster? Unzählige Male ist seither dem versucherischen Schriftgelehrten diese Frage gutgläubig und unwissend nachgesprochen worden, sie erfreut sich des Ansehens einer ernsten und vernünftigen Frage eines suchenden Menschen. Aber man hat den Zusammenhang nicht recht gelesen. Die ganze Geschichte vom barmherzigen Samariter ist eine einzige Abwehr und Zerstörung dieser Frage als einer satanischen durch Jesus.",
-          "zh": "對他而言，唯一的指示依然是：去行你所知道的，你就必活。如此，他固守的第一個陣地便被攻破了。隨後，他再次像那少年人一樣，躲進了倫理衝突中：「誰是我的鄰舍呢？」自那時以來，無數人出於善意與無知，一次次重溫著這個試探性律法師的提問，甚至被奉為尋求真理之人所提出的嚴肅而理性的問題。然而，人們沒有讀懂其中的脈絡。整部「好撒馬利亞人」的故事，其實是耶穌對這個撒但般提問的唯一一次徹底的防禦與粉碎。"
+          "zh": "對他而言，唯一的指示依然是：去行你所知道的，你就必活。如此，他固守的第一個陣地便被攻破了。隨後，他再次像那少年人一樣，躲進了倫理衝突中：「誰是我的鄰舍呢？」自那時以來，無數人出於善意與無知，一次次重溫著這個試探性律法師的提問，甚至被奉為尋求真理之人所提出的嚴肅而理性的問題。然而，人們沒有讀懂其中的脈絡。整部「好撒馬利亞人」的故事，其實是耶穌對這個撒但般的提問的唯一一次徹底的防禦與粉碎。"
         },
         {
           "id": "ch2-p73",
@@ -738,7 +738,7 @@ window.bookDataComplete = {
         {
           "id": "ch3-p11",
           "de": "Im Beruf darfst du das gute Gewissen haben\". Vgl. auch E. Brunner, Der Mittler, 377: \"Die Ethik des Evangeliums ist darum unmöglich, weil sie ernst ist.\" D 9 Mt 6,25. D 10 Das von Bonhoeffer abgewehrte Verständnis findet sich z.B. in Hegels Religionsphilosophie nach Lasson XlV, 151: \"Christus sagt: ,Sorget nicht für den andern Tag; jeder Tag hat seine eigene Sorge.' Solche Sorge ziemt aber dem Menschen.\" D 11 Mt 5,39. D 12 Mt 6,33. D 13 Vgl. Mk 15,20; die Verspottung gehört zur Kreuzigung Jesu. 72 Teil 1. 56 müßte nun folgendermaßen argumentieren: Der Vater sagt: Geh ins Bett. Er meint, du bist müde; er will nicht, daß ich müde bin.",
-          "zh": "（接上文孩子的例子，註：在職業中你可以存有無愧的良心。又如布魯內爾所言：「福音書的倫理之所以不可能，正因為它是嚴肅的。」黑格爾在宗教哲學中也對「不要為明天憂慮」的命令進行了類似的理智化辯解，認為「這種憂慮才符合人性的尊嚴」。）孩子必須這樣推論：父親說「去睡覺」，意思是「你累了」；但他的目的並非要我感到疲倦。"
+          "zh": "（接上文孩子的例子，註：在職業中你可以存有無愧的良心。又如布魯納所言：「福音書的倫理之所以不可能，正因為它是嚴肅的。」黑格爾在宗教哲學中也對「不要為明天憂慮」的命令進行了類似的理智化辯解，認為「這種憂慮才符合人性的尊嚴」。）孩子必須這樣推論：父親說「去睡覺」，意思是「你累了」；但他的目的並非要我感到疲倦。"
         },
         {
           "id": "ch3-p12",
@@ -803,7 +803,7 @@ window.bookDataComplete = {
         {
           "id": "ch3-p24",
           "de": "Solche Regeln zum ,Hantieren' mit der Bergpredigt (s. unten zu S. 191) hatte Bonhoeffer vor Augen, als er am 24.10.1936 DBW 14, 257 schrieb: \"Ich hoffe nun ... mein Buch [Nachfolge] fertig zu bringen, und hätte dann schon wieder größte Lust, an eine Hermeneutik zu gehen. Hier scheint mir eine ganz große Lücke zu liegen.\" 0 21 Dt.: \"das Seine tun\" (s. oben S. 55). ziskanischen Armutsideals22• Es könnte also gerade in der Weggabe der Güter der Mensch sich selbst und ein Ideal bejahen und nicht das Gebot Jesu, nicht frei von sich, sondern noch mehr in sich gefangen werden. Der Schritt in die Situation ist eben kein Angebot des Menschen an Jesus, sondern immer das gnädige Angebot Jesu an den Menschen.",
-          "zh": "因此，人極可能跨就恰恰在變賣財產的行動中肯定了自我與某個理想，而非耶穌的誡命，從而沒有脫離自我，反而更加深陷於自我之中。跨入那個情境的步伐絕非人向耶穌主動提出的要約，而始終是耶穌向人發出的恩典召喚。"
+          "zh": "因此，人極可能就恰恰在變賣財產的行動中肯定了自我與某個理想，而非耶穌的誡命，從而沒有脫離自我，反而更加深陷於自我之中。跨入那個情境的步伐絕非人向耶穌主動提出的要約，而始終是耶穌向人發出的恩典召喚。"
         },
         {
           "id": "ch3-p25",
@@ -859,7 +859,7 @@ window.bookDataComplete = {
         {
           "id": "ch4-p8",
           "de": "Noch einmal ist alles auf die Entscheidung gestellt, mitten in der Nachfolge, in der die Jünger stehen, wird noch einmal alles abgebrochen, alles offengelassen, nichts erwartet, nichts erzwungen. So einschneidend ist das, was jetzt gesagt werden soll. Also noch einmal, bevor das Gesetz der Nachfolge verkündigt wird, müssen sich selbst die Jünger freigeben lassen. \"Wenn einer mir nachfolgen will, der verleugne sich selbst\". Wie Petrus in der Verleugnung Christi sagte: ich kenne diesen Menschen niche, so soll der Nachfolgende nun zu sich selbst sagen. Selbstverleugnung kann niemals aufgehen in einer noch so großen Fülle einzelner Akte der Selbstzermarterung oder asketischen Übungen; es heißt nicht Selbstmord, weil auch hier noch der Eigenwille des Menschen sich durchsetzen kann.",
-          "zh": "一切再次取決於抉擇。在門徒所處的跟隨道路中，一切被再次打斷、再次敞開，毫無期待，毫無強迫。這表明即將宣講的內容是何等具有穿透力。因此，在宣佈跟隨的律法之前，即便是門徒也必須重獲自由。「若有人要跟從我，就當捨己（self-denial）」。正如彼得在三次否認基督時說「我不認得這個人」（馬太福音二十六章74節），跟隨者現在也應當這樣對自己說。捨己絕非等同於再多單個的自殘行為或禁欲操練；它不叫自殺，因為在自殺中人的自我意志仍然可能得逞。"
+          "zh": "一切再次取決於抉擇。在門徒所處的跟隨道路中，一切被再次打斷、再次敞開，毫無期待，毫無強迫。這表明即將宣講的內容是何等具有穿透力。因此，在宣佈跟隨的律法之前，即便是門徒也必須重獲自由。「若有人要跟從我，就當捨己（self-denial）」。正如彼得在三次否認基督時說「我不認得這個人」（馬太福音二十六章74節），跟隨者現在也應當這樣對自己說。捨己絕非等同於再多單個的自殘行為或禁慾操練；它不叫自殺，因為在自殺中人的自我意志仍然可能得逞。"
         },
         {
           "id": "ch4-p9",
@@ -970,7 +970,7 @@ window.bookDataComplete = {
         {
           "id": "ch5-p1",
           "de": "Die Nachfolge und der Einzelne. \"So jemand zu mir kommt und haßt nicht seinen Vater, Mutter, Weib, Kinder, Brüder, Schwestern, auch dazu sein eigen Leben, der kann nicht mein Jünger sein\" (Lk. 14,26).1 Der Ruf Jesu in die Nachfolge macht den Jünger zum Einzelnen. üb er will oder nicht, er muß sich entscheiden, er muß sich allein entscheiden. Es ist nicht eigene Wahl, Einzelner sein zu wollen, sondern Christus macht den Gerufenen zum Einzelnen. Jeder ist allein gerufen. Er muß allein folgen. In der Furcht vor diesem Alleinsein sucht der Mensch Schutz bei den Menschen und Dingen um ihn herum. Er entdeckt auf einmal alle seine Verantwortlichkeiten und klammert sich an sie.",
-          "zh": "跟隨與個體。「人到我這裡來，若不愛我勝過愛自己的父母、妻子、兒女、弟兄、姐妹，和自己的性命，就不能作我的門徒。」（路加福音十四章26節）耶穌召人跟隨的呼喊，使門徒成為了「個體」（Einzelne）。無論他願意與否，他都必須做出抉擇，且必須獨自抉擇。這並非他自己選擇要去成為一個個體，而是基督使那蒙召者成為了個體。每個人都是被單獨呼召的。他必須獨自跟隨。出於對這種孤單的恐懼，人便企圖在他周圍的人和事物中尋求庇護。他突然發現了自己所有的責任，並緊緊抓住它們。"
+          "zh": "跟隨與個體。「人到我這裡來，若不愛我勝過愛自己的父母、妻子、兒女、弟兄、姊妹，和自己的性命，就不能作我的門徒。」（路加福音十四章26節）耶穌召人跟隨的呼喊，使門徒成為了「個體」（Einzelne）。無論他願意與否，他都必須做出抉擇，且必須獨自抉擇。這並非他自己選擇要去成為一個個體，而是基督使那蒙召者成為了個體。每個人都是被單獨呼召的。他必須獨自跟隨。出於對這種孤單的恐懼，人便企圖在他周圍的人和事物中尋求庇護。他突然發現了自己所有的責任，並緊緊抓住它們。"
         },
         {
           "id": "ch5-p2",
@@ -985,7 +985,7 @@ window.bookDataComplete = {
         {
           "id": "ch5-p4",
           "de": "Vgl. März 1933 DBW 12, 259 im Vortrag \"Der Führer und der einzelne in der jungen Generation\". 88 Teil 1. 71 bejaht. Nicht die Willkür eines eigenwilligen Lebens, sondern Christus selbst führt den Jünger so in den Bruch.3 I Warum muß das so sein? Warum gibt es nicht ein ungebrochenes Hineinwachsen, ein langsames heiligendes Fortschreiten aus den natürlichen Ordnungen in die Gemeinschaft Christi? Was für eine ärgerliche Macht stellt sich hier zwischen den Menschen und die gottgegebenen Ordnungen seines natürlichen Lebens?4 Ist dieser Bruch nicht gesetzlicher Methodismus? Ist das nicht jene unfrohe Verachtung der guten Gaben Gottes, die mit der Freiheit des Christenmenschens nichts gemein hat?",
-          "zh": "（註：此段與上段重複，為注釋的延伸。潘霍華在1933年發表的演講《領袖與年輕一代中的個體》中也深入討論了個體與盲從的關係。）"
+          "zh": "（編註：本段德文原文延續上段〔已於上段譯出〕，並附註潘霍華在 1933 年 3 月演講《領袖與年輕一代中的個體》〔DBW 12, 259〕中也深入討論了個體與盲從的關係。）"
         },
         {
           "id": "ch5-p5",
@@ -1000,7 +1000,7 @@ window.bookDataComplete = {
         {
           "id": "ch5-p7",
           "de": "Bonhoeffer setzte sich seit seiner Berliner Dozentenzeit mit der Schöpfungsordnungstheologie besonders der Lutheraner auseinander, s. 1932 DBW 11, 312 und DB 525. D 5 Anspielung auf Luthers Schrift \"Von der Freiheit eines Christenmenschen\" (1520). D 6 V gl. E. Brunner, Der Mittler, 559:\" Einzig durch den Glauben an Christus, den Mittler, bekommt der Mensch ein wirklich ethisches Verhältnis zur geschichtlichen Wirklichkeit. \" 72 Die Nachfolge une! der Einzelne 89 Hebr. 1,2), darum ist er der einzige Mittler in der Welt. Es gibt seit Christus kein unmittelbares Verhältnis des Menschen mehr, weder zu Gott noch zur Welt; Christus will der Mittler sein.",
-          "zh": "（註：此段與上段重複，為注釋的延伸。潘霍華自他在柏林大學任講師期間起，就一直在與路德宗的「創造秩序神學」進行批判性清算。）"
+          "zh": "（編註：本段德文原文延續上段〔已於上段譯出〕，並附註潘霍華自柏林大學任講師以來，便持續與路德宗的「創造秩序神學」進行批判性對話，亦引用馬丁·路德《論基督徒的自由》（1520）及布魯納《中保》的論述。）"
         },
         {
           "id": "ch5-p8",
@@ -1020,7 +1020,7 @@ window.bookDataComplete = {
         {
           "id": "ch5-p11",
           "de": "Der von Jesus Gerufene lernt also, daß er in seiner Beziehung zur Welt in einer Täuschung gelebt hat. Diese Täuschung heißt 90 Teil 1. 73 Unmittelbarkeit.7 Sie hat ihn am Glauben und am Gehorsam gehindert. Nun weiß er, daß er selbst in den I engsten Bindungen seines Lebens, in der Bindung des Blutes an Vater und Mutter, an Kinder, Brüder und Schwestern, in der ehelichen Liebe, in den geschichtlichen Verantwortlichkeiten keine Unmittelbarkeit haben kann. Es gibt seit Jesus für seinen Jünger keine natürlichen, keine geschichtlichen, keine erlebnismäßigen Unmittelbarkeiten. Zwischen Sohn und Vater, zwischen Mann und Weib, zwischen dem Einzelnen und dem Volk steht Christus, der Mittler, ob sie ihn erkennen können oder nicht.",
-          "zh": "因此，那蒙耶穌呼召的人懂得了，他在與世界的關係中一直活在幻覺之中。這個幻覺就叫作「直接性」（Unmittelbarkeit）。這幻覺阻礙了他的信心與順服。如今他明白，即便在他生命中最親密的紐帶中——在與父母、兒女、弟兄姐妹的血緣關係中，在夫妻之愛中，在歷史責任中，他也絕不能享有直接性。自耶穌以來，對祂的門徒而言，不再有任何自然的、歷史的、或體驗上的直接性。在父與子、夫與妻、個體與民族之間，都站著中保基督，無論他們能否認出祂。"
+          "zh": "因此，那蒙耶穌呼召的人懂得了，他在與世界的關係中一直活在幻覺之中。這個幻覺就叫作「直接性」（Unmittelbarkeit）。這幻覺阻礙了他的信心與順服。如今他明白，即便在他生命中最親密的紐帶中——在與父母、兒女、弟兄姊妹的血緣關係中，在夫妻之愛中，在歷史責任中，他也絕不能享有直接性。自耶穌以來，對祂的門徒而言，不再有任何自然的、歷史的、或體驗上的直接性。在父與子、夫與妻、個體與民族之間，都站著中保基督，無論他們能否認出祂。"
         },
         {
           "id": "ch5-p12",
@@ -1040,17 +1040,17 @@ window.bookDataComplete = {
         {
           "id": "ch5-p15",
           "de": "Was mir nicht um Christi willen gegeben ist, kommt nicht von Gott. Der Dank für die Gaben der Schöpfung geschieht durch Jesus Christus, und die Bitte um gnädige Erhaltung dieses Lebens geschieht um Christi willen. Wofür ich nicht um Christi willen danken kann, dafür darf ich überhaupt nicht danken, es wird mir zur Sünde. Auch der Weg zu der \"gottgegebenen Wirklichkeit\" des anderen Menschen, mit dem ich zusammenlebe, geht durch Christus, oder es ist ein Irrweg. All unsere Versuche, die Kluft, die uns vom anderen Menschen trennt, die unüberwindliche Distanz, Andersheit, Fremdheit des anderen Menschen durch Mittel natürlicher oder seelischer Verbindung zu überwinden, müssen scheitern.",
-          "zh": "凡不是為了基督的緣故賜予我的，就不是來自上帝。對創造之恩賜的感恩是藉著耶穌基督發出的，求恩典保守這生命的祈求也是為了基督的緣故。凡我不能為了基督的緣故而感恩的事，我根本就不准去感恩，否則它對我就成了罪。同樣，通往與我共同生活的另一個人這「上帝賜予的現實」之道路，也是通過基督，否則就是一條迷途。我們企圖藉由自然或魂的紐帶，去跨越那將我們與他人隔開的深淵——那他人不可逾越的距離、異質性與陌生感，所有這些嘗試都注定要失敗。"
+          "zh": "凡不是為了基督的緣故賜予我的，就不是來自上帝。對創造之恩賜的感恩是藉著耶穌基督發出的，求恩典保守這生命的祈求也是為了基督的緣故。凡我不能為了基督的緣故而感恩的事，我根本就不准去感恩，否則它對我就成了罪。同樣，通往與我共同生活的另一個人這「上帝賜予的現實」之道路，也是透過基督，否則就是一條迷途。我們企圖藉由自然或魂的紐帶，去跨越那將我們與他人隔開的深淵——那他人不可逾越的距離、異質性與陌生感，所有這些嘗試都注定要失敗。"
         },
         {
           "id": "ch5-p16",
           "de": "Es führt kein eigener Weg von Mensch zu Mensch. Die liebevollste Einfühlung, die durchdachteste Psychologie, die natürlichste Offenheit dringt nicht zum anderen Menschen vor, es gibt keine seelischen Unmittelbarkeiten. 10 Christus steht dazwischen. Nur durch ihn hindurch geht der Weg zum Nächsten. Darum ist die Fürbitte der verheißungsvollste Weg zum Anderen, und das gemeinsame Gebet im Namen Christi die echtes te Gemeinschaft. Es gibt keine rechte Erkenntnis der Gaben Gottes ohne die Erkenntnis des Mittlers, um dessentwillen allein sie uns gegeben sind. Es gibt keinen echten Dank für Volk, Familie, Geschichte und Natur ohne eine tiefe Buße, die Christus über dem allen allein die Ehre gibt.",
-          "zh": "從人到人之間沒有一條屬於自己的道路。最富愛心的同理、最精密的心理學、最自然的坦誠，都無法穿透到另一個人面前，不存在任何魂的直接性。基督站在其中間。唯有通過祂，通往鄰舍的道路才行得通。因此，代求是通往他人最富應許的道路，而在基督之名下的共同禱告，才是最真實的共同體。若不認識那位我們唯獨因祂의緣故才得著恩賜的中保，就不會有對上帝恩賜的正確認識。若沒有深刻的悔改——將基督單單尊崇於民族、家庭、歷史與自然之上，就不會有對這些恩賜的真正感恩。"
+          "zh": "從人到人之間沒有一條屬於自己的道路。最富愛心的同理、最精密的心理學、最自然的坦誠，都無法穿透到另一個人面前，不存在任何魂的直接性。基督站在其中間。唯有透過祂，通往鄰舍的道路才行得通。因此，代求是通往他人最富應許的道路，而在基督之名下的共同禱告，才是最真實的共同體。若不認識那位我們唯獨因祂의緣故才得著恩賜的中保，就不會有對上帝恩賜的正確認識。若沒有深刻的悔改——將基督單單尊崇於民族、家庭、歷史與自然之上，就不會有對這些恩賜的真正感恩。"
         },
         {
           "id": "ch5-p17",
           "de": "Es gibt keine echte Bindung an die Gegebenheiten der geschaffenen Welt, es gibt I keine echten 8 Die Stichworte in diesem Absatz deuten auf Gefährdungen, wie Bonhoeffer sie u. a. in der Theologie Emil Brunners ieht. D 9 Vgl. oben S. 36: Luthers Schüler. D 10 1938 betonte Bonhoeffer in seiner Rechenschaft über die Lebensform in Finkenwalde DBW 5 (GL), 22: \" ... christliche Bruderschaft ist eine pneumatische und nicht eine psychische Wirklichkeit.\" 92 Teil 1. 75 Verantwortlichkeiten in der Welt ohne die Anerkennung des Bruches, durch den wir bereits von ihr getrennt sind. Es gibt keine echte Liebe zur Welt außer der Liebe, mit der Gott die Welt geliebt hat in Jesus Christus.",
-          "zh": "如果不承認我們早已與受造世界的既定事實相分離的決裂，在世上就不會有真正的聯結，也不會有真正的責任。除了上帝在耶穌基督裡愛世界的愛之外，就沒有真正對世界的愛。"
+          "zh": "如果不承認我們早已與受造世界的既定事實相分離的決裂，在世上就不會有真正的連結，也不會有真正的責任。除了上帝在耶穌基督裡愛世界的愛之外，就沒有真正對世界的愛。"
         },
         {
           "id": "ch5-p18",
@@ -1090,7 +1090,7 @@ window.bookDataComplete = {
         {
           "id": "ch5-p25",
           "de": "Er trennt, aber er vereint auch. So ist zwar jeder unmittelbare Weg zum Anderen abgeschnitten, aber es wird nun dem Nachfolgenden der neue und allein wirkliche Weg zum Andern über den Mittler gewiesen. \"Da sagte Petrus zu ihm: Siehe, wir haben alles verlassen und sind dir nachgefolgt. Jesus antwortete und sprach: Wahrlich, ich sage euch: Es ist niemand, so er verläßt Haus oder Brüder oder Schwestern oder Vater oder Mutter oder Weib oder Kinder oder Äcker um meinetwillen und um des Evangeliums willen, der nicht hundertfältig empfange: jetzt in dieser Zeit Häuser und Brüder und Schwestern und Mütter und Kinder und Äcker mitten unter Verfolgungen, und in der zukünftigen Welt das ewige Leben.",
-          "zh": "祂拆分，但祂也聯合。因此，雖然通往他人的任何直接道路都被切斷了，但如今向跟隨者指明了那藉由中保通往他人的、全新的且是唯一真實的道路。「彼得就對他說：『看哪，我們已經撇下所有的跟從你了。』耶穌說：『我實在告訴你們，人為我和福音撇下房屋，或是弟兄、姐妹、父母、兒女、田地，沒有不在今世得百倍的，就是房屋、弟兄、姐妹、母親、兒女、田地，並且要受逼迫，在來世必得永生。』」"
+          "zh": "祂拆分，但祂也聯合。因此，雖然通往他人的任何直接道路都被切斷了，但如今向跟隨者指明了那藉由中保通往他人的、全新的且是唯一真實的道路。「彼得就對他說：『看哪，我們已經撇下所有的跟從你了。』耶穌說：『我實在告訴你們，人為我和福音撇下房屋，或是弟兄、姊妹、父母、兒女、田地，沒有不在今世得百倍的，就是房屋、弟兄、姊妹、母親、兒女、田地，並且要受逼迫，在來世必得永生。』」"
         },
         {
           "id": "ch5-p26",
@@ -1100,7 +1100,7 @@ window.bookDataComplete = {
         {
           "id": "ch5-p27",
           "de": "Ihnen wird die Verheißung neuer Gemeinschaft gegeben. Hundertfältig sollen sie nach Jesu Wort schon in dieser Zeit empfangen, was sie verlassen haben. Jesus spricht hier von seiner Gemeinde, die sich in ihm findet. Wer den Vater verließ um Jesu willen, der findet hier gewiß einen I Vater wieder, er findet Brüder und Schwestern, ja es sind ihm sogar Äcker und Häuser bereitet. Jeder tritt allein in die Nachfolge, aber keiner bleibt allein in der Nachfolge. Dem, der es wagt, Einzelner zu werden auf das Wort hin, ist die Gemeinschaft der Gemeinde geschenkt. Er findet sich wieder in einer sichtbaren Bruderschaft, die ihm hundertfältig ersetzt, was er verlor.",
-          "zh": "給予他們的是新共同體的應許。照耶穌的話，他們在今世就必得著百倍於他們所撇下的。耶穌在此是在談論那在祂裡面尋見自身的「祂的教會」（Gemeinde）。凡是為了耶穌的緣故撇下父親的，在這裡必定重新尋回父親，他尋回弟兄姐妹，甚至連房屋田地都已為他預備好了。每個人都獨自跨入跟隨，但沒有人能在跟隨中獨自存留。對那敢於因著這話語而成為個體的人，教會的共同體被賜給了他。他重現在一個有形的兄弟關係（Bruderschaft）中，這關係將百倍地補償他所失去的一切。"
+          "zh": "給予他們的是新共同體的應許。照耶穌的話，他們在今世就必得著百倍於他們所撇下的。耶穌在此是在談論那在祂裡面尋見自身的「祂的教會」（Gemeinde）。凡是為了耶穌的緣故撇下父親的，在這裡必定重新尋回父親，他尋回弟兄姊妹，甚至連房屋田地都已為他預備好了。每個人都獨自跨入跟隨，但沒有人能在跟隨中獨自存留。對那敢於因著這話語而成為個體的人，教會的共同體被賜給了他。他重現在一個有形的兄弟關係（Bruderschaft）中，這關係將百倍地補償他所失去的一切。"
         },
         {
           "id": "ch5-p28",
@@ -1221,12 +1221,12 @@ window.bookDataComplete = {
         {
           "id": "ch6-p21",
           "de": "Er hat sie erschaffen. Er hat seinen Sohn auf I die Erde gesandt. Er baute seine Gemeinde auf Er3) Der Kaiser Jvlian schrieb in seinem 43. Brief höhnisch, er konfisziere die Güter der Christen nur, damit sie arm ins Himmelreich eingehen könnten22 Gelassenen.\" 0 21 Dt.: \"nicht rachbegierig\"; den Ausdruck zitiert Tholuck 85. Vgl. Tertullian, De patientia, X, 6; Cypri:m, De bono patientiae, 21. [J 22 Diese Bemerkung macht Tholuck 70 zur Seligpreisung der Armen, Mt 5,3. Die Briefstelle beiJulian s. Hertlein I, 547. 023 Tholuck 89 (mit Seitenstrich): \"Auch CCllvin verweist auf die im ganzen Weltlauf sich offenbarende Strafgerechtigkeit, welcher der demüthige Christ seine Sache anheimstellen könne.\" 0 den.",
-          "zh": "（接上文，註：此處包含溫柔者的歷史注釋。羅馬皇帝朱利安曾諷刺地寫信說，他沒收基督徒的財產只是為了讓他們能貧窮地進入天國；古教會將溫柔釋經為「不懷恨報復」，加爾文也指明上帝在歷史中彰顯懲罰的公義。）"
+          "zh": "（接上文，註：此處包含溫柔者的歷史註釋。羅馬皇帝朱利安曾諷刺地寫信說，他沒收基督徒的財產只是為了讓他們能貧窮地進入天國；古教會將溫柔釋經為「不懷恨報復」，加爾文也指明上帝在歷史中彰顯懲罰的公義。）"
         },
         {
           "id": "ch6-p22",
           "de": "So ist der Anfang schon in dieser Zeit gemacht. Ein Zeichen ist gegeben. Schon hier ist den Ohnmächtigen ein Stück Erde gegeben, die25 haben die Kirche, ihre Gemeinschaft, ihre Güter, Brüder und Schwestern -mitten unter Verfolgungen bis ans Kreuz. Aber auch Golgatha ist ein Stück Erde. Von Golgatha her, wo der Sanftmütigste starb, soll die Erde neu werden. Wenn das Reich Gottes kommt, dann werden die Sanftmütigen das Erdreich besitzen. \"Selig sind, die da hungert und dürstet nach der Gerechtigkeit, denn sie sollen satt werden.\" Nicht nur im Verzicht auf das eigene Recht, sondern sogar im Verzicht auf die eigene Gerechtigkeit leben die Nachfolgenden.",
-          "zh": "因此，起頭在今世就已經開始了。一個記號已被賜予。就在此時此地，一塊土地已被賜予了這些無能為力的人，他們擁有教會、他們的團契契合、他們的財物、弟兄和姐妹——在直到十字架的重重逼迫之中。然而，各各他也是一塊土地。從那最溫柔者死去的各各他開始，大地將被更新。當上帝的國降臨時，溫柔的人必承受地土。「飢渴慕義的人有福了，因為他們必得飽足。」跟隨者不僅活在對自身權利的放棄中，甚至也活在對自身義的放棄中。"
+          "zh": "因此，起頭在今世就已經開始了。一個記號已被賜予。就在此時此地，一塊土地已被賜予了這些無能為力的人，他們擁有教會、他們的團契、他們的財物、弟兄和姊妹——在直到十字架的重重逼迫之中。然而，各各他也是一塊土地。從那最溫柔者死去的各各他開始，大地將被更新。當上帝的國降臨時，溫柔的人必承受地土。「飢渴慕義的人有福了，因為他們必得飽足。」跟隨者不僅活在對自身權利的放棄中，甚至也活在對自身義的放棄中。"
         },
         {
           "id": "ch6-p23",
@@ -1271,7 +1271,7 @@ window.bookDataComplete = {
         {
           "id": "ch6-p31",
           "de": "D 35 1936 NL B 9,5 (55) mit Hinweis auf Ps 51,12 (\"Schaffe in mir, Gott, ein reines Herz\"): \"Buße = Weg des Herzens, um jenseits von gut und böse zu stehen durch Empfang vom Evangelium.\" D 36 DBW 2 (AS), 141: \"Solange ich noch auf mich reflektiere, um Christus zu finden, ist er nicht da. Ist er wirklich da, so sehe ich nur noch ihn.\" D 37 Hierzu in 1935 NL B 8 (22) Hinweis auf ,,1. Korinther 13\" (Vers 12). D 38 II Kor 3,18 (bei Tholuck 101 erwähnt). D 39 Dt.: \"die Frieden Machenden\". Das griechische Wort ist im \"Nestle\" mit Rotstift stark markiert. 0 40 Tholuck 103 weist hin auf Luthers Erklärung \"in der Randglosse\".",
-          "zh": "（接上文，註：此處包含清心與使人和睦的歷史注釋。潘霍華指出，悔改是心靈的道路，藉由領受福音而立於善惡之外；當我們仍在反省自身以尋找基督時，祂便不在那裡；若祂真的臨在，我們便只注視祂。此外，希臘原文的「使人和睦」在 Nestle 聖經中被紅筆重點標記。）"
+          "zh": "（接上文，註：此處包含清心與使人和睦的歷史註釋。潘霍華指出，悔改是心靈的道路，藉由領受福音而立於善惡之外；當我們仍在反省自身以尋找基督時，祂便不在那裡；若祂真的臨在，我們便只注視祂。此外，希臘原文的「使人和睦」在 Nestle 聖經中被紅筆重點標記。）"
         },
         {
           "id": "ch6-p32",
@@ -1281,7 +1281,7 @@ window.bookDataComplete = {
         {
           "id": "ch6-p33",
           "de": "Die Jünger Jesu halten Frieden, indem sie lieber selbst leiden, als daß sie einem Anderen Leid tun, sie bewahren Gemeinschaft, wo der Andere sie bricht, sie verzichten auf Selbstbehauptung und halten dem Haß und Unrecht stille. So überwinden sie Böses mit Gutem.42 So sind sie Stifter göttlichen Friedens mitten in einer Welt des Hasses und Krieges. Nirgends aber wird ihr Frieden größer sein als dort, wo sie den Bösen im Frieden begegnen und von ihnen zu leiden bereit sind. Die Friedfertigen werden mit ihrem Herrn das Kreuz tragen; denn am Kreuz wurde der Friede gemacht. 43 Weil sie so in das Friedenswerk Christi hereingezogen sind, berufen zum Werk des Sohnes Gottes, darum werden sie selbst Söhne Gottes genannt werden.",
-          "zh": "耶穌的門徒持守和平，他們寧可自己受難，也不願加害他人；在他人撕裂契合之處，他們持守契合；他們放棄自我主張，在仇恨與不義面前保持靜默。如此，他們以善勝惡（羅馬書十二章21節）。因此，在這充滿仇恨與戰爭的世界中，他們是神聖和平的奠基者。然而，當他們以和平迎向惡人、並甘願承受其折磨時，他們的和平將無以復加。使人和睦的人將與與他們的主一同背負十字架，因為和平是在十字架上成就的（以弗所書二章14-16節）。正因他們被接入基督這和平的工作中，被呼召去行上帝兒子的工作，因此他們自己也將被稱為上帝的兒子。"
+          "zh": "耶穌的門徒持守和平，他們寧可自己受難，也不願加害他人；在他人撕裂契合之處，他們持守契合；他們放棄自我主張，在仇恨與不義面前保持靜默。如此，他們以善勝惡（羅馬書十二章21節）。因此，在這充滿仇恨與戰爭的世界中，他們是神聖和平的奠基者。然而，當他們以和平迎向惡人、並甘願承受其折磨時，他們的和平將無以復加。使人和睦的人將與他們的主一同背負十字架，因為和平是在十字架上成就的（以弗所書二章14-16節）。正因他們被接入基督這和平的工作中，被呼召去行上帝兒子的工作，因此他們自己也將被稱為上帝的兒子。"
         },
         {
           "id": "ch6-p34",
@@ -1306,7 +1306,7 @@ window.bookDataComplete = {
         {
           "id": "ch6-p38",
           "de": "Ja, hinweg! Aber wohin? Ins Himmelreich. Seid fröhlich und getrost, es wird euch im Himmel wohl belohnt werden. Da stehen die Armen im Freudensaal47• Gott selbst wischt den Weinenden die Tränen der Fremde48 ab, er speist die Hungrigen mit seinem Abendmahl49• Die verwundeten und gemarterten Leiber stehen verklärt da, und statt der Kleider der Sünde und Buße tragen sie das weiße Kleid50 der ewigen Ge-I rechtigkeit. Aus dieser ewi46 Das Kalenderblatt 1936 in NL B 8 hat hier: \" ... diese entwurzelte Schar\"; ,wurzellos' bzw. ,vaterlandslos' war unter dem nationalsozialistischen Regime eine Schmähung.",
-          "zh": "是的，除掉！但除到哪裡？除到天國裡去。應當歡喜快樂，因為你們在天上的賞賜是大的。在那裡，窮人站在歡樂的殿堂中。上帝自己擦去哭泣者在異鄉流下的眼淚，祂用祂的筵席飽足飢餓者。那受傷與受折磨的身體顯出榮光，他們穿戴着永恆公義的白衣，取代了罪惡與悔改的衣裳。"
+          "zh": "是的，除掉！但除到哪裡？除到天國裡去。應當歡喜快樂，因為你們在天上的賞賜是大的。在那裡，窮人站在歡樂的殿堂中。上帝自己擦去哭泣者在異鄉流下的眼淚，祂用祂的筵席飽足飢餓者。那受傷與受折磨的身體顯出榮光，他們穿戴著永恆公義的白衣，取代了罪惡與悔改的衣裳。"
         },
         {
           "id": "ch6-p39",
@@ -1532,7 +1532,7 @@ window.bookDataComplete = {
         {
           "id": "ch7-p21",
           "de": "Westcott und F.J. A. Hort. 124 Teil 1. 105 ehren, uns über ihn erheben und also unser Leben höher einschätzen als das seine. Dieses Wort ist ein Schlag nach dem Bruder, ein Stoß nach seinem Herzen. Es soll treffen, verletzen, vernichten. Das wissentliche Schmähwort aber raubt dem Bruder auch in der Öffentlichkeit seine Ehre, will ihn auch bei anderen verächtlich machen, zielt im Haß auf die Vernichtung seiner inneren und äußeren Existenz. Ich vollstrecke Gericht an ihm. Das ist Mord. Der Mörder verfällt dem Gericht. Wer seinem Bruder zürnt, wer ihm ein böses Wort gibt, wer ihn öffentlich schmäht oder verleumdet, hat als Mörder vor Gott keinen Raum mehr.",
-          "zh": "（接上文，註：此處包含對「動怒」與「惡意毀謗」在古卷注釋中的說明，特別是 Westcott 與 Hort 對最古手抄本省略「無故」一詞的研究。）那話語是對弟兄的一擊，是刺向他心口的一刀。它旨在打擊、傷害與消滅。而那刻意的羞辱之言，更在公眾面前剝奪了弟兄的榮譽，企圖在他人面前對其肆意醜化，在仇恨中圖謀摧毀他內在與外在的生存。這是我在對他執行私刑審判。這就是殺人。殺人者必受審判。凡向弟兄動怒的、辱罵他的、在公眾面前羞辱或誹謗他的，作為殺人者在上帝面前都已無立足之地。"
+          "zh": "（接上文，註：此處包含對「動怒」與「惡意毀謗」在古卷註釋中的說明，特別是 Westcott 與 Hort 對最古手抄本省略「無故」一詞的研究。）那話語是對弟兄的一擊，是刺向他心口的一刀。它旨在打擊、傷害與消滅。而那刻意的羞辱之言，更在公眾面前剝奪了弟兄的榮譽，企圖在他人面前對其肆意醜化，在仇恨中圖謀摧毀他內在與外在的生存。這是我在對他執行私刑審判。這就是殺人。殺人者必受審判。凡向弟兄動怒的、辱罵他的、在公眾面前羞辱或誹謗他的，作為殺人者在上帝面前都已無立足之地。"
         },
         {
           "id": "ch7-p22",
@@ -1642,7 +1642,7 @@ window.bookDataComplete = {
         {
           "id": "ch7-p43",
           "de": "Das alttestamentliche Gesetz verwirft die Lüge durch den Eid. Jesus aber verwirft die Lüge durch das Verbot des Eides. Es geht hier wie dort um das Eine und Ganze, die Vernichtung der Unwahrheit im Leben der Glaubenden. Der Eid, den das Alte Testament gegen die Lüge stellte, wurde von der Lüge selbst ergriffen und in den Dienst gestellt. Sie vermochte sich noch durch den Eid zu sichern und Recht zu verschaffen. So muß die Lüge von Jesus dort gefaßt werden, wohin sie sich flüchtet, im Eid. Darum muß der Eid fallen, weil er zum Schutz der Lüge geworden ist. Das Attentat der Lüge auf den Eid konnte in doppelter Weise geschehen, so daß sie sich unter dem Eid behauptete (Meineid), oder so, daß sie sich in die Form des Eides selbst hineinstahl.",
-          "zh": "舊約律法藉由起誓來廢除謊言。耶穌卻藉由「禁止起誓」來廢除謊言。不論是在舊約還是在耶穌這裡，其核心目的只有一個，即在信徒的生活中徹底消滅虛假。舊約用來對抗謊言的起誓，如今被謊言本身所竊取並為其效勞。謊言竟能藉由起誓來為自己提供保障並獲取權益。因此，耶穌必須在謊言所逃避的最後堡壘——「起誓」中，去將謊言擒獲。所以起誓必須被廢除，因為它已成了謊言的保護傘。謊言對起誓的侵蝕可通過雙重方式發生：要麼是在誓言掩蓋下得逞，要麼是直接潛入起誓的形式本身之中。"
+          "zh": "舊約律法藉由起誓來廢除謊言。耶穌卻藉由「禁止起誓」來廢除謊言。不論是在舊約還是在耶穌這裡，其核心目的只有一個，即在信徒的生活中徹底消滅虛假。舊約用來對抗謊言的起誓，如今被謊言本身所竊取並為其效勞。謊言竟能藉由起誓來為自己提供保障並獲取權益。因此，耶穌必須在謊言所逃避的最後堡壘——「起誓」中，去將謊言擒獲。所以起誓必須被廢除，因為它已成了謊言的保護傘。謊言對起誓的侵蝕可透過雙重方式發生：要麼是在誓言掩蓋下得逞，要麼是直接潛入起誓的形式本身之中。"
         },
         {
           "id": "ch7-p44",
@@ -1662,7 +1662,7 @@ window.bookDataComplete = {
         {
           "id": "ch7-p47",
           "de": "Da der Christ niemals in der Kenntnis des Vergangenen irrtumsfrei ist, wird die Anrufung des Allwissenden Gottes für ihn nicht der Bestätigung der dem Irrtum unterworfenen Aussage, sondern der Reinheit seines Wissens und Gewissens dienen. Da aber der Christ auch niemals über seine Zukunft verfügt, ist ein eidliches Gelübde, z.B. ein Treueid!!2 für ihn von vornherein von größten Gefahren bedroht. Denn nicht nur seine eigene Zukunft hat der Christ nicht in der Hand, sondern erst recht nicht die Zukunft dessen, der ihn mit dem Treueid bindet. Es ist also um der Wahrhaftigkeit und der Nachfolge Jesu willen unmöglich, einen solchen Eid zu leisten, ohne ihn unter den Vorbehalt des Willens Gottes zu stellen.",
-          "zh": "既然基督徒對過去之事的了解絕非毫無謬誤，那麼呼求全知上帝作為見證，對他而言並非用來證實那可能出錯的陳述，而是用來見證其良心與所知內容的純潔。然而，既然基督徒也決不能支配自己的未來，那麼宣誓性質的承諾（例如「效效誓言」）對他而言從一開始就潛伏著極大的危險。因為基督徒不僅無法掌控自己的未來，更無法掌控那要求他宣誓效忠者的未來。因此，為了誠實以及跟隨耶穌的緣故，絕不可能去進行這樣的宣誓，除非將這誓言明確置於「上帝旨意」的保留條件之下。"
+          "zh": "既然基督徒對過去之事的了解絕非毫無謬誤，那麼呼求全知上帝作為見證，對他而言並非用來證實那可能出錯的陳述，而是用來見證其良心與所知內容的純潔。然而，既然基督徒也決不能支配自己的未來，那麼宣誓性質的承諾（例如「效忠誓言」）對他而言從一開始就潛伏著極大的危險。因為基督徒不僅無法掌控自己的未來，更無法掌控那要求他宣誓效忠者的未來。因此，為了誠實以及跟隨耶穌的緣故，絕不可能去進行這樣的宣誓，除非將這誓言明確置於「上帝旨意」的保留條件之下。"
         },
         {
           "id": "ch7-p48",
@@ -1707,7 +1707,7 @@ window.bookDataComplete = {
         {
           "id": "ch7-p56",
           "de": "So allein wird Gemeinschaft begründet und erhalten. Es wird hier deutlich, daß der Nachfolger Jesu, dem Unrecht zugefügt ist, nicht mehr an seinem eigenen Recht hängt als an einem Besitz, den er unter allen Umständen zu verteidigen habe, sondern daß er völlig frei von jeglichem Besitz allein an Jesus Christus gebunden ist und eben, indem er diese seine Bindung an Jesus allein bezeugt, die einzig tragfähige Grundlage der Gemeinschaft schafft und den Sünder in die Hand Jesu gibt. Die Überwindung des Anderen erfolgt nun dadurch, daß sein Böses sich totlaufen muß, daß es nicht findet, was es sucht, nämlich Widerstand und damit neues Böses, an dem es sich um so mehr entzünden könnte.",
-          "zh": "唯有如此，團契才得以建立與維繫。在此處顯而易見：那遭受不公的耶穌跟隨者，不再將自身的權利當作在任何情況下都必須捍衛的私產，而是完全脫離任何財產束縛、單單與耶穌基督相連結；並且正因他見證了這與耶穌的唯一連結，他奠定了團契契合唯一能成立的基礎，並將罪人交在耶穌的手中。對他人的克服此時發生在：對方的邪惡必須自行消解，因為它找不到它所尋找的對手——即抵抗，從而找不到能使其更加熊熊燃燒的新惡。"
+          "zh": "唯有如此，團契才得以建立與維繫。在此處顯而易見：那遭受不公的耶穌跟隨者，不再將自身的權利當作在任何情況下都必須捍衛的私產，而是完全脫離任何財產束縛、單單與耶穌基督相連結；並且正因他見證了這與耶穌的唯一連結，他奠定了團契唯一能成立的基礎，並將罪人交在耶穌的手中。對他人的克服此時發生在：對方的邪惡必須自行消解，因為它找不到它所尋找的對手——即抵抗，從而找不到能使其更加熊熊燃燒的新惡。"
         },
         {
           "id": "ch7-p57",
@@ -1742,7 +1742,7 @@ window.bookDataComplete = {
         {
           "id": "ch7-p63",
           "de": "Althaus, Religiöser Sozialismus, 81: \" Luther nennt schon die Verantwortung der Mutter, ihr Kind zu schützen, ein ,Amt' ... \". D 122 Diese Unterscheidung betonte z.B. P. Althaus, Der Geisr der luthcrischen Ethik, 41: \"Man bewährt in der Hingabe an die Ordnungen die gleiche Liebe, die das Gesetz des Reiches Gottes ist. Der Dienst-Charakter der Ordnungen schließt al>ch die Haadlungcn ein, die für den oberflächlichen Blick das genaue Gegenteil des vom Evangelium Gebocencn sind wie z.B. die Übung der Gewalt im Amte.\" D 123 Siche CA XVI (BSLK 70 f). Die Unterschcidung zwischen Person und Amt, bci der es der Reformation um die Rechtsordnung gegangen war, bezog E.",
-          "zh": "（接上文，註：此處包含對當時神學論爭的歷史注釋。神學家阿爾特豪斯等人強調，通過投身於國家體制秩序，展現了同樣的愛；即使在職分中行使暴力這類表面上與福音命令截然相反的行為，也被視為服侍。特洛爾奇則將人與職分的區分歸結為罪惡狀態下的基督徒倫理。而在納粹統治下，官府體制被極度腐化，訴諸「職分順從」往往成為個人參與罪惡行徑時推卸責任的藉口。）"
+          "zh": "（接上文，註：此處包含對當時神學論爭的歷史註釋。神學家阿爾特豪斯等人強調，透過投身於國家體制秩序，展現了同樣的愛；即使在職分中行使暴力這類表面上與福音命令截然相反的行為，也被視為服侍。特洛爾奇則將人與職分的區分歸結為罪惡狀態下的基督徒倫理。而在納粹統治下，官府體制被極度腐化，訴諸「職分順從」往往成為個人參與罪惡行徑時推卸責任的藉口。）"
         },
         {
           "id": "ch7-p64",
@@ -1943,7 +1943,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p3",
           "de": "\") gemäß den griechischen Begriffen ölxmoouvl'j (\" Gerechtigkeit\") und JtOLElV (\"tun\") im Haupttext des \"Nestle\". Das von Luther mit \"Almosen\" übersetzte Wort steht als Lesart im Apparat. A. Schlatter, Matthäus, erklärt zur Stelle: \"Die Formel ,Gerechtigkeit' wurde bei den Palästinensern zum Namen der Wohltätigkeit.\" 0 2 Hier -und in V. 6 und 18 -folgt Bonhoeffer Luther und nicht dem Haupttext im \"Nestle\", in den die Lesart EV TW <PUVEQW (\"öffentlich\") nicht aufgenommen ist. 0 3 Mit der Warnung vor menschlich eigenwilligem \"chiliastisch-revolutionären\" Schwärmertum (P. Althaus, Der Geist der lutherischen Ethik, 43) stimmt Bonhoeffer überein.",
-          "zh": "（接上文，註：此處包含希臘文術語的注釋，指出巴勒斯坦猶太人常將「公義」等同於施捨善行；並指出潘霍華在此處同意阿爾特豪斯對防範人類任性的「千禧年革命狂熱」的警告。）"
+          "zh": "（接上文，註：此處包含希臘文術語的註釋，指出巴勒斯坦猶太人常將「公義」等同於施捨善行；並指出潘霍華在此處同意阿爾特豪斯對防範人類任性的「千禧年革命狂熱」的警告。）"
         },
         {
           "id": "ch8-p4",
@@ -1958,12 +1958,12 @@ window.bookDataComplete = {
         {
           "id": "ch8-p6",
           "de": "Weiß er nichts von den offenbaren Geboten Gottes, die die Sünde zu bannen gegeben wurden? Ist dieses Außerordentliche, das da gefordert ist, nicht der Erweis des geistlichen Hochmuts, der der Anfang aller Schwärmerei gewesen ist?8 Nein, gerade nicht das Außerordentliche, sondern das ganz Alltägliche, das Reguläre, das eigene Freude an eigener Gestalt\" -davor warnt Bonhoeffer (im Einklang mit Barths Vorbehalten gegen \"Verwirklichungen in einem dem Menschen eigenen Raum\", die Barth dann im Brief vom 14. 10. 1936 DBW 14, 251 äußerte). 05 V gl. 8. 10. 1931 GS I 61: \"Die Unsichtbarkeit macht uns kaputt.\" 0 6 Bonhoeffer lehnt hier wie z.B. S. 69 ab, daß Nachfolge-Gehorsam zu ,Schwärmerei' erklärt wird. 0 7 Vgl. \"nicht in selbstgewählten Werken\" bei F.",
-          "zh": "（接上文，註：此處包含注釋，提到潘霍華警惕「因自己的樣式而自我陶醉」，這與巴特對「人類自我實現」的保留意見一致。潘霍華也曾感嘆「無形性讓我們崩潰」，但他在此堅決拒絕將跟隨的順從貶低為「狂熱」。）"
+          "zh": "（接上文，註：此處包含註釋，提到潘霍華警惕「因自己的樣式而自我陶醉」，這與巴特對「人類自我實現」的保留意見一致。潘霍華也曾感嘆「無形性讓我們崩潰」，但他在此堅決拒絕將跟隨的順從貶低為「狂熱」。）"
         },
         {
           "id": "ch8-p7",
           "de": "Gogarten, Politische Ethik, 166 (mit Hinweis auf Luther), von Bonhoeffer besprochen 1932/33 DBW 12,162.08 Vgl. E. Brunner, Das Gebot, 466: \"christliche Schwärmerei\" ist gefährlich durch ihre pharisäische \"hochmütige Selbstüberhebung\" (s. auch S.113). Verborgene ist das Zeichen echten Gehorsams und echter Demut. Wiese Jesus seine Jünger hinein in ihr Volk, in ihren Beruf, ihre Verantwortung, in den Gehorsam gegen das Gesetz, wie es die I Schriftgelehrten dem Volk auslegten, dann hätte er sich als ein Frommer, ein wahrhaftiger Demütiger, ein Gehorsamer gezeigt. Er hätte einen kräftigen Antrieb zu ernsterer Frömmigkeit, strengerem Gehorsam gegeben.",
-          "zh": "（接上文，註：此處包含注釋，布魯內爾指責「基督教狂熱」因其法利賽人式的「驕傲自大」而極其危險。）不，恰恰不是超凡，而是那完全日常的、常規的、隱秘的事物，才是真實順從與真實謙卑的標誌。如果耶穌只是指引祂的門徒回到他們的民族、他們的職業、他們的職責中，去順從文士向百姓所闡釋的律法，那麼祂就會顯明自己是一個虔敬、真正謙卑且順從的人。祂本會給予更嚴肅的虔敬、更嚴格的順從以強大的推動力。"
+          "zh": "（接上文，註：此處包含註釋，布魯納指責「基督教狂熱」因其法利賽人式的「驕傲自大」而極其危險。）不，恰恰不是超凡，而是那完全日常的、常規的、隱秘的事物，才是真實順從與真實謙卑的標誌。如果耶穌只是指引祂的門徒回到他們的民族、他們的職業、他們的職責中，去順從文士向百姓所闡釋的律法，那麼祂就會顯明自己是一個虔敬、真正謙卑且順從的人。祂本會給予更嚴肅的虔敬、更嚴格的順從以強大的推動力。"
         },
         {
           "id": "ch8-p8",
@@ -1998,7 +1998,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p14",
           "de": "Wie ist dieser Widerspruch zu verstehen? Wir fragen erstens 11: Wem soll das Sichtbare der Nachfolge verborgen sein? nicht den anderen Menschen, sie sollen vielmehr das Licht des Jüngers Jesu leuchten sehen, wohl aber dem, der das Sichtbare tut, soll es verborgen sein. Er soll in der Nachfolge bleiben und auf den sehen, der ihm vorangeht, nicht aber auf sich selbst und das was er tut. Der Nachfolgende ist sich selbst verborgen in seiner Gerechtigkeit. Natürlich ieht er das Außerordentliche auch, aber er bleibt sich selbst darin verborgen; er ieht es nur, indem er auf Jesus ieht, und hier eben ieht er es nicht mehr als das Außerordentliche, sondern als das Selbstverständliche, Reguläre.",
-          "zh": "這一矛盾該如何理解？我們首先提問：跟隨的有形之物應當對「誰」隱秘？並非對他人隱秘，他人反而應當看見耶穌門徒的光在照亮；然而，對於「那行有形之事的人自己」，它應當是隱秘的。他應當存留在跟隨中，注視著走在他前頭的祂，而非注視著他自己以及他所行的事。跟隨者在自身的公義中，對他自己是隱秘的。他固然也看見這超凡，但他在此對自己保持隱秘；他唯有在注視耶穌時才看見它，而恰恰在此， he 不再將其視為超凡，而是視為理所當然、常規的。"
+          "zh": "這一矛盾該如何理解？我們首先提問：跟隨的有形之物應當對「誰」隱秘？並非對他人隱秘，他人反而應當看見耶穌門徒的光在照亮；然而，對於「那行有形之事的人自己」，它應當是隱秘的。他應當存留在跟隨中，注視著走在他前頭的祂，而非注視著他自己以及他所行的事。跟隨者在自身的公義中，對他自己是隱秘的。他固然也看見這超凡，但他在此對自己保持隱秘；他唯有在注視耶穌時才看見它，而恰恰在此， 他不再將其視為超凡，而是視為理所當然、常規的。"
         },
         {
           "id": "ch8-p15",
@@ -2023,7 +2023,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p19",
           "de": "Auch die außerordentliche Liebe zum Feind bleibt dem Nachfolgenden verborgen. Er ieht den Feind ja nicht mehr als Feind, wenn er liebt. Diese Blindheit oder vielmehr dieser durch Christus erleuchtete Blick des Nachfolgenden ist seine Gewißheit. Die Verborgenheit seines Lebens vor sich selbst ist seine Verheißung. Der Verborgenheit entspricht die Öffentlichkeit. Es ist nichts verborgen, das nicht offenbar werde. 16 Das ist von Gott 13 V gl. Bonhoeffers Unterscheidung von actus reflexus und actus directus in der Habilitationsschrift. Das ,direkte Agieren' beschreibt er, mit Ausdrücken Luthers, DBW 2 (AS), 118: \" ... auch das agere ist hier [in der Gemeinde] pati\"dasselbe Ineinander von ,Tun' und ,Erleiden' wie S. 148 f.",
-          "zh": "同樣，對仇敵那超凡的愛對跟隨者也是隱秘的。因為當他在愛時，他已不再將仇敵看作仇敵。這種盲目——或者更確切地說，這被基督照亮了的眼光——是跟隨者的確確證。他生命對其自身的隱秘，是他的應許。與隱秘相對應的，是「公開」。因為掩蓋的事沒有不顯出來的。這來自上帝——在祂面前，一切隱秘之事早已是顯明的。"
+          "zh": "同樣，對仇敵那超凡的愛對跟隨者也是隱秘的。因為當他在愛時，他已不再將仇敵看作仇敵。這種盲目——或者更確切地說，這被基督照亮了的眼光——是跟隨者的確證。他生命對其自身的隱秘，是他的應許。與隱秘相對應的，是「公開」。因為掩蓋的事沒有不顯出來的。這來自上帝——在祂面前，一切隱秘之事早已是顯明的。"
         },
         {
           "id": "ch8-p20",
@@ -2058,12 +2058,12 @@ window.bookDataComplete = {
         {
           "id": "ch8-p26",
           "de": "Jesus lehrt seine Jünger beten. Was bedeutet das? Daß wir beten dürfen, ist keine Selbstverständlichkeit. Zwar ist das Gebet ein natürliches Bedürfnis des menschlichen Herzens, aber darin hat es noch kein Recht vor Gott. Selbst dort, wo es in fester Zucht und Übung gehalten wird, kann es fruchtlos und ohne Verheißung sein. Die Jünger dürfen beten, weil Jesus es ihnen sagt, der den Vater kennt. Er verheißt ihnen, daß Gott sie erhören wird. So beten die Jünger allein, weil sie in der Gemeinschaft Jesu stehen, in seiner Nachfolge. Wer an Jesus gebunden ist in der Nachfolge, der hat durch ihn I den Zugang zum Vater.",
-          "zh": "由此，一切正確的禱告都是「中介的禱告」。不存在無中介的禱告。在禱告中，也絕存在通往天父的直接道路。我們唯有藉著耶穌基督，才能在禱告中找到天父。禱告的前提是信心，即與基督的連結。祂是我們禱告的唯一中介者。因著祂的話語，我們禱告。因此，我們的禱告始終是與祂的話語相連結的禱告。"
+          "zh": "由此，一切正確的禱告都是「中介的禱告」。不存在無中介的禱告。在禱告中，也絕不存在通往天父的直接道路。我們唯有藉著耶穌基督，才能在禱告中找到天父。禱告的前提是信心，即與基督的連結。祂是我們禱告的唯一中介者。因著祂的話語，我們禱告。因此，我們的禱告始終是與祂的話語相連結的禱告。"
         },
         {
           "id": "ch8-p27",
           "de": "Damit ist jedes rechte Gebet vermitteltes Gebet. Es gibt kein unvermitteltes Beten. Es gibt auch im Gebet keinen unmittelbaren Zugang zum Vater. Nur durch Jesus Christus können wir im Gebet den Vater finden. Die Voraussetzung des Gebetes ist der Glaube, die Bindung an Christus. Er ist der alleinige Mittler unseres Gebetes. Auf sein Wort hin beten wir. So ist unser Gebet immer an sein Wort gebundenes Gebet. 20 Ga12,20. 158 Teil r. 139 Wir beten zu Gott, an den wir durch Christus glauben. Daher kann unser Gebet niemals eine Beschwörung Gottes sein, wir brauchen uns vor ihm nicht mehr darzustellen. Wir dürfen wissen, daß er weiß, was wir bedürfen, ehe wir darum bitten.21 Das gibt unserem Gebet größte Zuversicht und fröhliche Gewißheit.",
-          "zh": "我們向那藉著基督所信靠的上帝禱告。因此，我們的禱告絕不能是對上帝的法術勒索，我們無須再在祂面前自我表現。我們得以知道，在我們祈求以先，祂早已知道我們所需的。這給予我們的禱告以極大的信靠與歡欣的確確證。"
+          "zh": "我們向那藉著基督所信靠的上帝禱告。因此，我們的禱告絕不能是對上帝的法術勒索，我們無須再在祂面前自我表現。我們得以知道，在我們祈求以先，祂早已知道我們所需的。這給予我們的禱告以極大的信靠與歡欣的確證。"
         },
         {
           "id": "ch8-p28",
@@ -2093,7 +2093,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p33",
           "de": "Dann allein ist mein Gebet gewiß, stark und rein, wenn es aus dem Willen Jesu kommt. Dann ist Beten auch wirklich I Bitten. Das Kind bittet den Vater, den es kennt. Nicht die allgemeine Anbetung23, sondern das Bitten ist das Wesen des christlichen Gebets. Das entspricht der Haltung des Menschen vor Gott, daß er mit ausgestreckter Hand den bittet, von dem er weiß, daß er ein väterliches Herz hat. Wenn auch das rechte Gebet eine verborgene Sache ist, so ist damit gewiß die Gebetsgemeinschaft nicht ausgeschlossen, so deutlich auch ihre Gefahren nun geworden sein mögen. Es kommt zuletzt weder auf die Straße oder auf das Kämmerlein, noch auf kurze oder auf lange Gebete, sei es in der Litanei des 23 1935 NL B 8 (47): \"Anbeten ist schon große titanenhafte Möglichkeit des Menschen.\" Kirchengebets, sei es in dem Seufzen dessen, der nicht weiß, was er beten solF\\ noch auf den Einzelnen oder auf die Gemeinschaft an, sondern auf die eine Erkenntnis: euer Vater weiß, was ihr bedürfet.",
-          "zh": "唯有當我的禱告出於耶穌的旨意時，它才是確信、強大且純潔的。那時，禱告才真正是「祈求」。孩子向他所認得的父親祈求。基督徒禱告的本質並非普遍性的膜拜，而是祈求。這符合人在上帝面前的姿態，即伸出雙手，向那他深知擁有一顆父親之心的祂祈求。雖然正確的禱告是隱秘的事，但這絕非排除了「禱告的團契契合」，儘管其危險如今已顯得極其清晰。歸根結底，這既不取決於街頭還是內屋，也不取決於長篇大論還是三言兩語，亦不取決於個人還是團體，而唯獨取決於這一個認識：你們的父早已知道你們所需的。"
+          "zh": "唯有當我的禱告出於耶穌的旨意時，它才是確信、強大且純潔的。那時，禱告才真正是「祈求」。孩子向他所認得的父親祈求。基督徒禱告的本質並非普遍性的膜拜，而是祈求。這符合人在上帝面前的姿態，即伸出雙手，向那他深知擁有一顆父親之心的祂祈求。雖然正確的禱告是隱秘的事，但這絕非排除了「禱告的團契」，儘管其危險如今已顯得極其清晰。歸根結底，這既不取決於街頭還是內屋，也不取決於長篇大論還是三言兩語，亦不取決於個人還是團體，而唯獨取決於這一個認識：你們的父早已知道你們所需的。"
         },
         {
           "id": "ch8-p34",
@@ -2118,7 +2118,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p38",
           "de": "Hier ist der Satan überwunden, die Macht der Welt, der Sünde und des Todes gebrochen. Noch steht Gottes Reich im Leiden und im Kampf. Die kleine Gemeinde der Herausgerufenen hat daran teilbekommen. Sie stehen unter der Königsherrschaft Gottes in neuer Gerechtigkeit, aber mitten unter Verfolgung29• Gott wolle das Reich Jesu Christi auf Erden in seiner Gemeinde wachsen lassen, er wolle den Reichen dieser Welt bald ein Ende bereiten und sein Reich mit Macht und Herrlichkeit herbeiführen. \"Dein Wille geschehe auf Erden wie im Himmel.\" -In der Gemeinschaft Jesu Christi haben die Nachfolgenden ihren I Willen ganz an Gottes Willen hingegeben.",
-          "zh": "在此，撒旦已被克服，世界、罪惡與死亡的權勢已被粉碎。此時上帝的國依然處於受難與爭戰之中。這群被召出的小小會眾亦有份於其中。他們處在上帝以全新公義實施的王權統治之下，但同時也身處逼迫之中。願上帝使耶穌基督在世上的國度在祂的會眾中增長，願祂早日終結這世上的列國，以大能與榮耀帶來祂的國度。「願你的旨意行在地上，如同行在天上。」——在耶穌基督的契合中，跟隨者已將他們的意志完全降服於上帝的旨意。"
+          "zh": "在此，撒但已被克服，世界、罪惡與死亡的權勢已被粉碎。此時上帝的國依然處於受難與爭戰之中。這群被召出的小小會眾亦有份於其中。他們處在上帝以全新公義實施的王權統治之下，但同時也身處逼迫之中。願上帝使耶穌基督在世上的國度在祂的會眾中增長，願祂早日終結這世上的列國，以大能與榮耀帶來祂的國度。「願你的旨意行在地上，如同行在天上。」——在耶穌基督的契合中，跟隨者已將他們的意志完全降服於上帝的旨意。"
         },
         {
           "id": "ch8-p39",
@@ -2138,7 +2138,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p42",
           "de": "Die in der Gemeinschaft Jesu ohne Sünde leben dürften, sündigen täglich durch allerlei Unglauben, Trägheit zum Gebet, Zuchtlosigkeit des Leibes, durch allerlei Selbstgefälligkeit, Neid, Haß und Ehrgeiz. Darum sollen sie täglich um Gottes Vergebung bitten. Gott aber will ihre Bitte nur erhören, wenn sie auch einander brüderlich und willig ihre Schuld vergeben. So tragen sie gemeinsam ihre Schuld vor Gott und bitten gemeinsam um Gnade. Gott wolle nicht nur mir meine Schuld, sondern uns unsere Schuld vergeben. \"Führe uns nicht in Versuchung.\" Vielfältig sind die Versuchungen der Nachfolgenden. Von allen Seiten greift sie der Satan an und will sie zu Fall bringen.",
-          "zh": "那些本蒙允許在耶穌契合中過無罪生活的人，每天卻因著種種不信、禱告的懈怠、身體的放縱，以及種種自滿、嫉妒、仇恨與野心而犯罪。因此，他們應當每日求上帝寬恕。然而，上帝只有在他們也弟兄般甘心寬恕彼此的債時，才願意垂聽他們的祈求。因此，他們共同將自己的罪咎帶到上帝面前，共同祈求恩典。上帝不僅要免「我」的債，更要免「我們」的債。「不叫我們遇見試探。」跟隨者面臨的試探是林林總總的。撒旦從四面八方向他們發起攻擊，企圖使他們跌倒。"
+          "zh": "那些本蒙允許在耶穌契合中過無罪生活的人，每天卻因著種種不信、禱告的懈怠、身體的放縱，以及種種自滿、嫉妒、仇恨與野心而犯罪。因此，他們應當每日求上帝寬恕。然而，上帝只有在他們也弟兄般甘心寬恕彼此的債時，才願意垂聽他們的祈求。因此，他們共同將自己的罪咎帶到上帝面前，共同祈求恩典。上帝不僅要免「我」的債，更要免「我們」的債。「不叫我們遇見試探。」跟隨者面臨的試探是林林總總的。撒但從四面八方向他們發起攻擊，企圖使他們跌倒。"
         },
         {
           "id": "ch8-p43",
@@ -2228,7 +2228,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p60",
           "de": "Wie geht der Nachfolgende einfältig mit den Gütern der Erde um? Nicht den Gebrauch der Güter versagt ihnen Jesus. Jesus war Mensch, aß und trank wie seine Jünger. Er hlt dadurch den Gebrauch der Güter der Erde gereinigt. Die Güter, die sich unter der Hand verzehren, die zur täglichen Notdurft und Nahrung des leiblichen Lebens dienen43, soll der Nachfolgende dankbar gebrauchen. \"Man muß wie Pilger wandeln, / frei, bloß und wahrlich leer; / viel sammeln, halten, handeln / macht unsern Gang nur schwer. / Wer will, der trag sich tot; / wir reisen abgeschieden, / mit wenigem zufrieden; / wir brauchen's nur zur Not\" (Tersteegen).44 Dazu sind die Güter gegeben, daß sie gebraucht werden; aber nicht dazu, daß sie gesammelt werden.",
-          "zh": "跟隨者該如何單純地對待地上的財物？耶穌絕非禁止他們使用物資。耶穌是人，祂與祂的門徒一樣吃喝。祂藉此潔淨了對地上物資的使用。那些在使用中消耗、用以滿足肉身生活每日必需與營養的物資，跟隨者應當感恩地去使用。物資被賜予是為了被「使用」，而非為了被「積攢」。"
+          "zh": "跟隨者該如何單純地對待地上的財物？耶穌絕非禁止他們使用物資。耶穌是人，祂與祂的門徒一樣吃喝。祂藉此潔淨了對地上物資的使用。那些在使用中消耗、用以滿足肉身生活每日必需與營養的物資，跟隨者應當感恩地去使用。特斯特根（Tersteegen）的詩句寫道：「人當如朝聖客般行走，／自由、赤身且真正空無一物；／多所積攢、執守與交易，／只會使我們的腳步沉重。／誰願意，就任他勞累至死；／我們超然獨行，／以微薄為足；／僅為所需而取用。」物資被賜予是為了被「使用」，而非為了被「積攢」。"
         },
         {
           "id": "ch8-p61",
@@ -2308,7 +2308,7 @@ window.bookDataComplete = {
         {
           "id": "ch8-p76",
           "de": "Das Vöglein fliegt und singet, machet Nester und zeuget Junge; das ist seine Arbeit, aber davon nähret s!ch's nicht. Ochsen pflügen, Pferde tragen und streiten, Schafe geben Wolle, Milch, Käse, das ist ihre Arbeit; aber davon nähren sie sich nicht; sondern die Erde trägt Gras und nährt sie durch Gottes Segen. Also soll und muß der Mensch auch arbeiten und etwas tun, aber doch daneben wissen, daß ein Anderer sei, der ihn ernähre, denn seine Arbeit, nämlich Gottes reicher Segen; wiewohl es scheinet, als nähre ihn seine Arbeit, weil Gott ohne seine Arbeit ihm nichts gibt. Wiewohl das Vöglein nicht säet noch erntet, aber doch müßte Hungers sterben, wo es nicht nach der Speise flöge urid suchte.",
-          "zh": "（接上文，註：此處引述馬丁·路德對飛鳥的生動比喻：「小鳥飛翔歌唱、築巢育雛，這是牠的工作，但牠並不以此養活自己。牛耕地、馬負重、羊產毛，這是牠們的工作，但牠們並不以此養活自己；而是大地生長青草，藉著上帝的祝福養活牠們。因此，人也應當且必須工作並有所作為，但與此同時必須知道：養活他的乃是另一位，而非他的工作，即上帝豐盛的祝福；雖然表面上看起來是他的工作養活了他，因為上帝若沒有他的工作便不賜予他任何東西。雖然小鳥不種也不收，但牠若不飛出去尋找食物，也會餓死。）"
+          "zh": "（接上文，註：此處引述馬丁·路德對飛鳥的生動比喻：「小鳥飛翔歌唱、築巢育雛，這是牠的工作，但牠並不以此養活自己。牛耕地、馬負重、羊產毛，這是牠們的工作，但牠們並不以此養活自己；而是大地生長青草，藉著上帝的祝福養活牠們。因此，人也應當且必須工作並有所作為，但與此同時必須知道：養活他的乃是另一位，而非他的工作，即上帝豐盛的祝福；雖然表面上看起來是他的工作養活了他，因為上帝若沒有他的工作便不賜予他任何東西。雖然小鳥不種也不收，但牠若不飛出去尋找食物，也會餓死。」）"
         },
         {
           "id": "ch8-p77",
@@ -2589,7 +2589,7 @@ window.bookDataComplete = {
         {
           "id": "ch9-p49",
           "de": "Jesus kennt nur eine einzige Möglichkeit: einfach hingehen und gehorchen. Nicht deuten, anwenden, sondern tun, gehorchen. So allein ist Jesu Wort gehört. Aber auch wieder nicht vom Tun als von einer idealen Möglichkeit reden, sondern wirklich mit dem Tun anfangen.29 Dieses Wort, dem ich über mich rechtgebe, dieses Wort, das aus dem \"ich habe dich erkannt\" herkommt, das mich sofort ins Tun, ins Gehorchen stellt, ist der Fels, auf dem ich ein I Haus bauen kann. Diesem Wort Jesu aus der Ewigkeit her entspricht nur noch das schlichte Tun. Jesus hat geredet, sein ist das Wort, unser ist der Gehorsam. Allein im Tun behält das Wort Jesu unter uns seine Ehre, seine Kraft und Macht.",
-          "zh": "現在，暴風雨可以肆虐這房屋，但它再也無法撕裂那藉由祂的話語所建立起來的與耶穌的契合。在「行」之外，唯獨剩下「不行」。絕不存在「想行、卻沒行」這回事。凡是以「行」之外的其他方式去處置耶穌話語的人，都是在否定耶穌，對山上寶訓說「不」，不遵行祂的話語。一切追問、將其問題化以及詮釋，皆是「不行」。且當我我的信仰、我原則上的首肯之時，耶穌依然稱之為「不行」。"
+          "zh": "現在，暴風雨可以肆虐這房屋，但它再也無法撕裂那藉由祂的話語所建立起來的與耶穌的契合。在「行」之外，唯獨剩下「不行」。絕不存在「想行、卻沒行」這回事。凡是以「行」之外的其他方式去處置耶穌話語的人，都是在否定耶穌，對山上寶訓說「不」，不遵行祂的話語。一切追問、將其問題化以及詮釋，皆是「不行」。且即使我再怎麼誓言我的信仰、我原則上的首肯，耶穌依然稱之為「不行」。"
         },
         {
           "id": "ch9-p50",
@@ -2630,7 +2630,7 @@ window.bookDataComplete = {
         {
           "id": "ch10-p3",
           "de": "Bei dem ersten Wort weicht Bonhoeffer auch vom griechischen Text ab, dessen Bedeutung \"abgemattet\" ist; im lateinischen Text steht \"vexati\" (\"mißhandelt\" oder \"gequält\"). Zur Wortwahl \"mißhandelt\" vgl. DB 612: Im April 1936 \"wurde W. Süßbach, ein junger Pastor jüdischer Abstammung in der Provinz Brandenburg, von einer SA-Gruppe überfallen und übel zusammengeschlagen\" (danach ins Finkenwalder Predigerseminar geholt). 194 Teil 1. 175 ihm bringt4, und durch manchen armen Bettler am Wegrand fernhalten wollen (Mk. 10,48), müssen erkennen, daß Jesus sich seinen Dienst durch sie nicht einschränken läßt.",
-          "zh": "（接上文，註：此處包含字詞注釋，指出潘霍華在此將德文譯為「受凌辱/被虐待」，這與1936年4月神學生蘇斯巴赫在勃蘭登堡被納粹衝鋒隊殘暴毆打、隨後被接至芬肯瓦德避難的悲慘遭遇息息相關。）"
+          "zh": "（接上文，註：此處包含字詞註釋，指出潘霍華在此將德文譯為「受凌辱/被虐待」，這與1936年4月神學生蘇斯巴赫在勃蘭登堡被納粹衝鋒隊殘暴毆打、隨後被接至芬肯瓦德避難的悲慘遭遇息息相關。）"
         },
         {
           "id": "ch10-p4",
@@ -2685,7 +2685,7 @@ window.bookDataComplete = {
         {
           "id": "ch10-p14",
           "de": "Es ist allein der erwählende Ruf Jesu, der die Zwölf vereint: Simon, den Felsenmannl4, Matthäus, den Zöllner, Simon, den Zeloten, den Eiferer um Recht und Gesetz gegen heidnische Bedrückungl5, Johannes, den Jesus lieb hatte und der an Jesu Busen lag16, und die anderen, von denen uns nur der Name blieb, und schließlich Judas Ischarioth, der ihn verriet. Nichts auf der Welt hätte diese Männer zu demselben Werk zu verbinden vermocht als der Ruf Jesu. Hier war alle frühere Entzweiung überwunden, und neue, feste Gemeinschaft war in Jesus begründet. Daß auch Judas ausging, um das Christuswerk zu tun, bleibt ein dunkles Rätsel und eine furchtbare Warnung.",
-          "zh": "唯獨耶穌那挑選的呼召，將這十二個人聯合在一起：西門（磐石之人）、稅吏馬太、奮銳黨西門（即在異教壓迫下極力維護律法與正義的狂熱者）、耶穌所愛的約翰（曾貼近耶穌胸膛的）、其他那些僅給我們留下名字的人，以及最終那背叛祂的加略人猶大。除了耶穌的呼召之外，世上沒有任何力量能將這些人聯結在同一個工作之中。在此，一切先前的分裂均被克服，全新且堅固的契合在耶穌裡得以立基。然而，連猶大也曾出去行基督的工作，這始終是一個黑暗的謎，也是一個可怕的警告。"
+          "zh": "唯獨耶穌那挑選的呼召，將這十二個人聯合在一起：西門（磐石之人）、稅吏馬太、奮銳黨西門（即在異教壓迫下極力維護律法與正義的狂熱者）、耶穌所愛的約翰（曾貼近耶穌胸膛的）、其他那些僅給我們留下名字的人，以及最終那背叛祂的加略人猶大。除了耶穌的呼召之外，世上沒有任何力量能將這些人連結在同一個工作之中。在此，一切先前的分裂均被克服，全新且堅固的契合在耶穌裡得以立基。然而，連猶大也曾出去行基督的工作，這始終是一個黑暗的謎，也是一個可怕的警告。"
         },
         {
           "id": "ch10-p15",
@@ -2735,17 +2735,17 @@ window.bookDataComplete = {
         {
           "id": "ch10-p24",
           "de": "Es ist wohl gut, nicht zu übersehen, daß es sich hier um ein Gebot Jesu handelt. Ja, der Besitzstand der Jünger ist bis ins einzelne geregelt. Nicht als Bettler, nicht mit zerrissenen Kleidern sollen sie sich auffällig machen und den anderen als Parasiten zur Last fallen. Aber in dem Dienstkleid der Armut sollen sie einhergehen. Sie sollen so wenig bei sich haben wie der, der über Land geht und gewiß ist, daß er abends bei Freunden das Haus findet, das ihn beherbergt und ihn mit der nötigen Nahrung versorgt. Solches Vertrauen sollen 22 Mt 10,9 f vgl. Mk 6,8 f; Lk 9,3. Schlüsse zieht Tholuck 177' diese\" Variationen\", die \"dem Buchstaben nach das Gegentheil aussagen\", seien \"auch für den Ausleger der Bergpredigt lehrreich\", nämlich dahingehend, daß man, wie die hermeneutische Regel bei Tholuck 174 besagt, kein Recht habe, \"es mit dem Buchstaben so genau zu nehmen\". 182 Die Boten (Matthäus 10) 201 sie zwar nicht auf Menschen setzen, aber auf den, der sie gesandt hat, und auf den himmlischen Vater, der für sie sorgen wird.23 Damit werden sie die Botschaft glaubwürdig machen. die sie I verkündigen, nämlich die anbrechende Herrschaft Gottes auf Erden.",
-          "zh": "最好不要忽視：這在這裡是一條耶穌的命令。是的，門徒的財產狀態被規范到了細節。他們絕非要作為乞丐、穿著破爛衣服去博取眼球，或者作為寄生蟲成為他人的累贅。然而，他們應當穿著那貧窮的「服侍之服」行路。他們身帶之物應當少之又少，如同一個行路者深信他晚上必在朋友那裡找到留宿的房屋、並獲取所需的食物。他們絕不應將這種信靠寄託於人類，而是寄託於那差遣了他們的祂、以及那必將看顧他們的天父。藉此，他們將使其宣告的「上帝在大地上的治權臨近」的信息顯為可信。"
+          "zh": "最好不要忽視：這在這裡是一條耶穌的命令。是的，門徒的財產狀態被規範到了細節。他們絕非要作為乞丐、穿著破爛衣服去博取眼球，或者作為寄生蟲成為他人的累贅。然而，他們應當穿著那貧窮的「服侍之服」行路。他們身帶之物應當少之又少，如同一個行路者深信他晚上必在朋友那裡找到留宿的房屋、並獲取所需的食物。他們絕不應將這種信靠寄託於人類，而是寄託於那差遣了他們的祂、以及那必將看顧他們的天父。藉此，他們將使其宣告的「上帝在大地上的治權臨近」的信息顯為可信。"
         },
         {
           "id": "ch10-p25",
           "de": "In derselben Freiheit, in der sie ihren Dienst tun. sollen sie auch Herberge und Nahrung annehmen, nicht als Bettelbrot, sondern als die Speise, deren ein Arbeiter wen ist. ,Arbeiter' nennt Jesus seine Boten. Trägheit allerdings ist nicht der Speise wert. 24 Aber was ist Arbeit, wenn nicht dieser Kampf mit den Mächten des Satans, dieser Kampf um die Herzen der Menschen, dieser Verzicht auf eigenen Ruhm, auf dic Güter und Freuden der Welt, um des Dienstes an den Armen, Mißhandelten, Elenden willen? Gott selbst hat Mühe und Arbeit gehabt mit den Menschen (Jes. 43,24), die Seele Jesu hat gearbeitet bis zum Tode am Kreuz zu unserem Heil Ges. 53,11).",
-          "zh": "在他們履行服侍的同等自由中，他們也應當接受留宿與食物——這絕非當作討來的施捨，而是當作「工人得飲食是應當的」那一物資。耶穌稱祂的使者為「工人」。當然，懶惰是不配得飲食的。然而，如果這並非與撒旦權勢的搏鬥、非為了爭取人心而戰、非為了解救貧窮、受凌辱與可憐的人而放棄自身的虛名及世界的財富與歡樂，那還有什麼能被稱作「工作」？上帝自己也曾為人類承受勞苦與工作，耶穌的心靈為我們的救恩勞苦直至十字架上的死亡。"
+          "zh": "在他們履行服侍的同等自由中，他們也應當接受留宿與食物——這絕非當作討來的施捨，而是當作「工人得飲食是應當的」那一物資。耶穌稱祂的使者為「工人」。當然，懶惰是不配得飲食的。然而，如果這並非與撒但權勢的搏鬥、非為了爭取人心而戰、非為了解救貧窮、受凌辱與可憐的人而放棄自身的虛名及世界的財富與歡樂，那還有什麼能被稱作「工作」？上帝自己也曾為人類承受勞苦與工作，耶穌的心靈為我們的救恩勞苦直至十字架上的死亡。"
         },
         {
           "id": "ch10-p26",
           "de": "An dieser Arbeit nehmen die Boten teil, in der Verkündigung, in der Überwindung des Satans und im fürbittenden Gebet. 25 Wer diese Arbeit nicht anerkennt, hat noch nichts begriffen vom Dienst des treuen Boten Jesu. Ohne Beschämung dürfen sie den täglichcn Lohn ihrer Arbeit empfangen, ohne Beschämung aber sollen sie dabei arm bleiben um ihres Dienstes willen. \"Wo ihr aber in eine Stadt oder einen Markt geht, da erkundigt euch, ob jemand darin sei, der es wert ist; und bei demselben bleihet, bis ihr von dannen zieht. Wo ihr aber in ein Haus geht, so grüßet es; und so es das Haus wert ist, wird euer Friede auf sie kommen.",
-          "zh": "使者們正是有份於這工作——在宣告中、在克敵撒旦中、以及在代求的禱告中。凡不承認這工作的，便根本未曾理解耶穌忠實使者的服侍。他們可以毫無愧色地領受其每日工作的報償，但他們也應當毫無怨言地為著其服侍的緣故保持貧窮。「你們無論進哪一城，哪一鄉，私下打聽那裡誰是好人，就住在他家，直住到走的時候。進他家去的時候，要向那家請安。那家若配得，你們所求的平安就必臨到那家；」"
+          "zh": "使者們正是有份於這工作——在宣告中、在克敵撒但中、以及在代求的禱告中。凡不承認這工作的，便根本未曾理解耶穌忠實使者的服侍。他們可以毫無愧色地領受其每日工作的報償，但他們也應當毫無怨言地為著其服侍的緣故保持貧窮。「你們無論進哪一城，哪一鄉，私下打聽那裡誰是好人，就住在他家，直住到走的時候。進他家去的時候，要向那家請安。那家若配得，你們所求的平安就必臨到那家；」"
         },
         {
           "id": "ch10-p27",
@@ -2795,7 +2795,7 @@ window.bookDataComplete = {
         {
           "id": "ch10-p36",
           "de": "Denn ihr seid es nicht, die da reden, sondern eures Vaters Geist ist es, der durch euch redet. Es wird aber ein Bruder den anderen zum Tod überantworten und der Vater den Sohn, und die Kinder werden sich empören wider ihre Eltern und ihnen zum Tode helfen. Und ihr müßt gehaßt werden von jedermann um meines Namens willen. Wer aber bis an das Ende beharrt, der wird selig. Wenn sie euch aber in einer Stadt verfolgen, so flieht in eine andere. Wahrlich, ich sage euch: Ihr werdet mit den Städten Israels nicht zu Ende kommen, bis des Menschen Sohn kommt. Der Jünger ist nicht über seinen Meister noch der Knecht über den Herrn.",
-          "zh": "因為說話的其實不是你們，乃是你們父的靈在你們裡面說話。弟兄要把弟兄送到死地，父親要把兒子送到死地；兒女要與父母為敵，害死他們；並且你們要為我的名被眾人恨惡。唯有忍耐到底的必然得救。有人在這城裡逼迫你們，就逃到那城裡去。我實在告訴你們，以色列的城邑，你們還沒有走遍，人子就到了。學生不能高過先生；僕人不能高過主人。」（馬太福音十章16-24節）"
+          "zh": "「因為說話的其實不是你們，乃是你們父的靈在你們裡面說話。弟兄要把弟兄送到死地，父親要把兒子送到死地；兒女要與父母為敵，害死他們；並且你們要為我的名被眾人恨惡。唯有忍耐到底的必然得救。有人在這城裡逼迫你們，就逃到那城裡去。我實在告訴你們，以色列的城邑，你們還沒有走遍，人子就到了。學生不能高過先生；僕人不能高過主人。」（馬太福音十章16-24節）"
         },
         {
           "id": "ch10-p37",
@@ -2865,7 +2865,7 @@ window.bookDataComplete = {
         {
           "id": "ch10-p50",
           "de": "Nicht heimliche Sektiererei36, sondern öffentliche Predigt soll das Evangelium sein. Auch wenn es heute noch hier und da in Winkeln leben muß, in der letzten Zeit wird diese Predigt den ganzen Erdkreis erfüllen zum Heil und zur Verwerfung. Die Offenbarung des J ohannes aber weissagt: \"und ich sah einen Engel fliegen mitten durch den Himmel, der hatte ein ewiges Evangelium zu verkündigen denen, die auf Erden wohnen, und allen Heiden und Geschlechtern und Sprachen und Völkern\" (14,6). Darum \"fürchtet euch nicht!\" Nicht die Menschen sind zu fürchten. Sie vermögen den Jüngern Jesu nicht viel anzuhaben.",
-          "zh": "福音絕不能是隱秘的「宗派主義」，而必須是公開的宣講。即便在今天它有時不得不藏身於角落，但在末後之日，這一宣講必充滿整個地極，帶來拯救與棄絕。因此「不要怕！」人不值得懼怕。他們無法對耶穌的門徒造成實質性的傷害。"
+          "zh": "福音絕不能是隱秘的「宗派主義」，而必須是公開的宣講。即便在今天它有時不得不藏身於角落，但在末後之日，這一宣講必充滿整個地極，帶來拯救與棄絕。然而，約翰的啟示錄如此預言：「我又看見另有一位天使飛在空中，有永遠的福音要傳給住在地上的人，就是各國、各族、各方、各民。」（啟示錄十四章6節）因此「不要怕！」人不值得懼怕。他們無法對耶穌的門徒造成實質性的傷害。"
         },
         {
           "id": "ch10-p51",
@@ -2875,7 +2875,7 @@ window.bookDataComplete = {
         {
           "id": "ch10-p52",
           "de": "Er, der keinen Sperling zu Boden fallen ieht ohne sein Wollen und Wissen, er läßt den Seinen nichts geschehen, als was ihnen und der Sache, für die sie stehen, gut und nützlich ist. Wir sind in Gottes Händen. Darum \"fürchtet euch nicht!\". Die Zeit ist kurz. Die Ewigkeit ist lang. Es ist Entscheidungszeit. Wer hier am Wort und am Bekenntnis bleibt, bei dem wird in der Stunde des Gerichts Jesus Christus stehen. Er wird ihn kennen und sich zu ihm stellen, wenn der Verklä-I ger sein Recht fordern wird. Alle Welt wird Zeuge sein, wenn Jesus uns ern Namen nennen wird vor seinem himmlischen Vater. Wer sich im Leben zu Jesus gehalten hat, zu dem wird sich Jesus in der Ewigkeit halten.",
-          "zh": "那連一隻麻雀掉在地上若非祂旨意便不許的祂，絕不容許任何事情臨到祂的子民，除非這對他們自己以及他們所代表的事業是有益且有助的。我們是在上帝的手中。因此「不要怕！」。時間是短暫的。永恆是長久的。此時正是決定的時刻。凡在此時堅守聖言與宣認的人，耶穌基督必將在審判的時刻侍立在其身側。當控告者前來索要權益時，主必認識他並捍衛他。當耶穌在天父面前說出我們的名字時，整個世界都將見證這一刻。凡在今生聯結於耶穌的人，耶穌在永恆中也必與他聯結。"
+          "zh": "那連一隻麻雀掉在地上若非祂旨意便不許的祂，絕不容許任何事情臨到祂的子民，除非這對他們自己以及他們所代表的事業是有益且有助的。我們是在上帝的手中。因此「不要怕！」。時間是短暫的。永恆是長久的。此時正是決定的時刻。凡在此時堅守聖言與宣認的人，耶穌基督必將在審判的時刻侍立在其身側。當控告者前來索要權益時，主必認識他並捍衛他。當耶穌在天父面前說出我們的名字時，整個世界都將見證這一刻。凡在今生連結於耶穌的人，耶穌在永恆中也必與他連結。"
         },
         {
           "id": "ch10-p53",
@@ -2997,7 +2997,7 @@ window.bookDataComplete = {
         {
           "id": "ch12-p5",
           "de": "Gegenwärtig ist uns der Christus, den uns die ganze Schrift bezeugt. Er ist der Menschgewordene, Gekreuzigte, Auferstandene und Verklärte, er begegnet uns in seinem Wort. Die verschiedene Begrifflichkeit, in der die Synoptiker und Paulus dieses Zeugnis weitergeben, tut der Einheit des Schriftzeugnisses keinen Abbruch1ol. I 10) Die Verwechslung von ontologischen Aussagen und verkündigendem Zeugnis ist das Wesen aller Schwarmgeisterei. 4 Der Satz: Christus ist auferstanden und gegenwärtig, ist ontologisch verstanden die Aufhebung der Einheit der Schrift. Denn er schlösse In sich eine Aussage über die Existenzweise Jesu Christi, die z.B. von der des synoptischen Jesus unterschieden ist.",
-          "zh": "（接上文，註：此處包含字詞注釋，指出若將「基督已復活並臨在」作孤立的本體論理解，會使其變成一個神學教條原則，從而破壞聖經的合一。這正如狂熱的「完全主義/成聖派」因本體論式的誤解，將約翰一書三章6節「凡住在祂裡面的就不犯罪」孤立出來，當作可以直接體驗的本體論起點，脫離了聖言的約束。）"
+          "zh": "（接上文，註：此處包含字詞註釋，指出若將「基督已復活並臨在」作孤立的本體論理解，會使其變成一個神學教條原則，從而破壞聖經的合一。這正如狂熱的「完全主義/成聖派」因本體論式的誤解，將約翰一書三章6節「凡住在祂裡面的就不犯罪」孤立出來，當作可以直接體驗的本體論起點，脫離了聖言的約束。）"
         },
         {
           "id": "ch12-p6",
@@ -3007,7 +3007,7 @@ window.bookDataComplete = {
         {
           "id": "ch12-p7",
           "de": "Dem steht der Charakter des verkündigenden Zeugnisses absolut entgegen. Der Satz: Christus ist auferstanden und gegenwärtig, ist streng als Zeugnis der Schrift verstanden nur als Wort der Schrift wahr. Diesem Wort schenke ich Glauben. Es gibt für mich hier keinen denkbaren anderen Zugang zu dieser Wahrheit als durch dieses Wort. Mit diesem Wort aber ist mir in gleicher Weise die Gegenwart des paulinischen wie des synoptischen Christus bezeugt, so daß die Nähe zu dem einen oder anderen durch nichts bestimmt wird als durch das Wort, durch das Zeugnis der Schrift. Damit ist natürlich niemals bestritten, daß Paulus ein von den Synoptikern durch Gegenstand und Begrifflichkeit unterschiedenes Zeugnis hat, aber es sind beide streng im Zusammenhang des Schriftganzen verstanden.",
-          "zh": "（接上文，註：此處包含注釋，指出新約各卷的權威性並非先驗死板確定的，而是必須在每一個具體見證中，去證實其對基督見證的正確性。因此在下文中，將會展現「跟隨」這一概念如何在保羅書信的見證中，以被改變的術語被接納並深化。）"
+          "zh": "（接上文，註：此處包含註釋，指出新約各卷的權威性並非先驗死板確定的，而是必須在每一個具體見證中，去證實其對基督見證的正確性。因此在下文中，將會展現「跟隨」這一概念如何在保羅書信的見證中，以被改變的術語被接納並深化。）"
         },
         {
           "id": "ch12-p8",
@@ -3017,7 +3017,7 @@ window.bookDataComplete = {
         {
           "id": "ch12-p9",
           "de": "Der Name Jesu Christi wird über dem Täufling genannt, der Mensch wird damit dieses Namens teilhaftig, er wird \"in Jesum Christum\" hineingetauft (dS10 R. 6,3, Ga!. 3,27, Mt. 28,19). Nun gehört er zu Jesus Christus. Er ist der Herrschaft der Weh entrissen und ist Christi Eigentum geworden. So bedeutet die Taufe einen Bruch. Christus greift in den Machtbereich des Satans ein und legt seine Hand auf die Seinen, schafft sich seine Gemeinde. Vergangenes und Zukünftiges sind damit auseinandergerissen. Das Alte ist vergangen, es ist alles neu geworden. 11 Nicht geschieht der Bruch dadurch, daß ein Mensch seine Ketten zerreißt, weil er nach einer neuen, freien Ordnung seines Lebens und der Dinge ein unstillbares Verlangen trägt.",
-          "zh": "耶穌基督的名被宣告在受洗者之上，人藉此分得了這一名字，他被「受洗歸入耶穌基督」（羅馬書六章3節，加拉太書三章27節，馬太福音二十八章19節）。此時他屬於耶穌基督。他被從這世界的治權中奪回，變成了基督的財產。因此，洗禮意味著一個「割裂」。基督切入撒旦的權勢範圍，將手按在屬祂的人身上，建立祂的會眾。過去與未來由此被撕裂開來。舊事已過，都變成新的了。這一割裂絕非因為人自己砸碎了鎖鏈（因為他對一種新的、自由的生活與事物秩序抱有不可遏制的渴望）。"
+          "zh": "耶穌基督的名被宣告在受洗者之上，人藉此分得了這一名字，他被「受洗歸入耶穌基督」（羅馬書六章3節，加拉太書三章27節，馬太福音二十八章19節）。此時他屬於耶穌基督。他被從這世界的治權中奪回，變成了基督的財產。因此，洗禮意味著一個「割裂」。基督切入撒但的權勢範圍，將手按在屬祂的人身上，建立祂的會眾。過去與未來由此被撕裂開來。舊事已過，都變成新的了。這一割裂絕非因為人自己砸碎了鎖鏈（因為他對一種新的、自由的生活與事物秩序抱有不可遏制的渴望）。"
         },
         {
           "id": "ch12-p10",
@@ -3072,7 +3072,7 @@ window.bookDataComplete = {
         {
           "id": "ch12-p20",
           "de": "Er tut diesen Schritt allein. Aber er findet wieder, was er verließ, Brüder, Schwestern, Häuser, Äkker. 21 Der Getaufte lebt in der sichtbaren Gemeinde Jesu Christi. Was das bedeutet und einschließt, muß in zwei weiteren Abschnitten über den ,Leib Christi' und über die ,sichtbare Gemeinde' gezeigt werden. Die Taufe und ihre Gabe ist etwas Einmaliges22• Mit der I Taufe Christi kann keiner zweimal getauft werden13). Die Unwiederholbarkeit und Einzigkeit dieser Gnadentat Gottes will der Hebräerbrief an jener dunklen Stelle verkündigen, in der er für Getaufte und Bekehrt die Möglichkeit einer zweiten ßuße leugnet (Hebr. 6,4 ff.).",
-          "zh": "他獨自邁出這一步。但他重又尋回了他所放棄的事物：弟兄、姐妹、房屋、田地（馬可福音十章30節）。受洗者活在耶穌基督的有形會眾之中。這所代表與包含的意義，將在隨後關於「基督的身體」與「有形會眾」的兩個章節中予以展現。洗禮及其恩賜是「一生一次的」。藉由基督的洗禮，沒有人能受兩次洗。"
+          "zh": "他獨自邁出這一步。但他重又尋回了他所放棄的事物：弟兄、姊妹、房屋、田地（馬可福音十章30節）。受洗者活在耶穌基督的有形會眾之中。這所代表與包含的意義，將在隨後關於「基督的身體」與「有形會眾」的兩個章節中予以展現。洗禮及其恩賜是「一生一次的」。藉由基督的洗禮，沒有人能受兩次洗。"
         },
         {
           "id": "ch12-p21",
@@ -3148,7 +3148,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p8",
           "de": "In ihm fiel die ganze Menschheit, in ,Adam' (Mensch) fiel ,der Mensch' (R. 5,19). Christus ist der zweite Mensch (1. Kor. 15,47), in eiern die neue Menschheit geschaffen wird. Er ist der ,neue Mensch'. Von hier aus verstehen wir erst das Wesen der leiblichen Gemeinschaft, die den Jüngern mit Jesus geschenkt war. Daß die Bindung der Jünger in der Nachfolge eine leibliche war, ist nicht zufällig, sondern von der Menschwerdung her notwendig. Der Prophet und Lehrer bedürfte keiner Nachfolger, er brauchte Schüler und Zuhörer. Der menschgewordene Sohn Gottes, der in das menschliche Fleisch gekommen ist, braucht eine Nachfolgergemeinde, die nicht nur seiner Lehre, sondern gerade auch seines Leibes teilhaftig wird.",
-          "zh": "在亞當裡整個舊人類都墮落了，在亞當裡「人」墮落了（羅馬書五章19節）。基督是第二個人（哥林多前書十五章47節），新人類在祂裡面得以被創造出來。祂是「新人」。由此，我們方能理解曾賜予門徒與耶穌那肉身契合的本質。門徒在跟隨中與主的聯結是肉身的聯結，這絕非偶然，而是道成肉身所必然要求的。先知與教師不需要跟隨者，他們只需要學生與聽眾。而那進入人類肉身的道成肉身之子，卻需要一個跟隨者的會眾，這會眾不僅有份於祂的教理，更切實有份於「祂的身體」。"
+          "zh": "在亞當裡整個舊人類都墮落了，在亞當裡「人」墮落了（羅馬書五章19節）。基督是第二個人（哥林多前書十五章47節），新人類在祂裡面得以被創造出來。祂是「新人」。由此，我們方能理解曾賜予門徒與耶穌那肉身契合的本質。門徒在跟隨中與主的連結是肉身的連結，這絕非偶然，而是道成肉身所必然要求的。先知與教師不需要跟隨者，他們只需要學生與聽眾。而那進入人類肉身的道成肉身之子，卻需要一個跟隨者的會眾，這會眾不僅有份於祂的教理，更切實有份於「祂的身體」。"
         },
         {
           "id": "ch13-p9",
@@ -3238,12 +3238,12 @@ window.bookDataComplete = {
         {
           "id": "ch13-p26",
           "de": "Aber es ist ein ernster Unterschied, ob wir hier sind oder dort.26 So ist Einheit und Unterschiedenheit notwendig beisammen. Die Kirche ist Einer, sie ist der Leib Christi, aber sie ist zugleich die Vielheit und Gemeinschaft der Gliede?7 (R. 12,5; 1. Kor. 12,12 H.). Der Leib hat viele Glieder und ein jedes, Auge, Hand oder Fuß, ist und bleibt, was es ist, -dies ist der Sinn des paulinischen Vergleichs! Hand wird nicht Auge, und Auge wird nicht Ohr. Jedes bleibt, was es ist. Aber doch sind sie nur, was sie sind als Glieder an dem Einen Leib, als dienende 23 Weiterführung der Formel \"Christus als Gemeinde existierend\" aus DBW 1 (SC), 126 und oft; DBW 2 (AS), 108.",
-          "zh": "在此處，聖靈的「職分」清晰地彰顯了出來。正是聖靈，將基督帶給了每一個個人（以弗所書三章17節，哥林多前書十二章3節）。祂藉著召集個人來建立祂的教會，然而其整體的建造在基督裡其實早已完工（以弗所書二章22節、四章12節，歌羅西書二章7節）。祂創造了身體各肢體之間的契合（哥林多後書引十三章13節，羅馬書十五章30節、五章5節，歌羅西書一章8節，以弗所書四章3節）。主就是那靈（哥林多後書三章17節）。基督的教會，正是那在聖靈中如今臨在的基督。如此，基督身體的生命，便變成了我們的生命。在基督裡，我們不再活出我們自己的生命，而是基督在我們裡面活出祂的生命。"
+          "zh": "在此處，聖靈的「職分」清晰地彰顯了出來。正是聖靈，將基督帶給了每一個個人（以弗所書三章17節，哥林多前書十二章3節）。祂藉著召集個人來建立祂的教會，然而其整體的建造在基督裡其實早已完工（以弗所書二章22節、四章12節，歌羅西書二章7節）。祂創造了身體各肢體之間的契合（哥林多後書十三章13節，羅馬書十五章30節、五章5節，歌羅西書一章8節，以弗所書四章3節）。主就是那靈（哥林多後書三章17節）。基督的教會，正是那在聖靈中如今臨在的基督。如此，基督身體的生命，便變成了我們的生命。在基督裡，我們不再活出我們自己的生命，而是基督在我們裡面活出祂的生命。"
         },
         {
           "id": "ch13-p27",
           "de": "D 24 Eph 1,23; Luther übersetzt EV rramv: \"in allen [Menschen]\". D 25 Vgl. DBW 1 (SC), 257, den Hinweis auf Eph 5,32 und das Buch von T. Schmidt, Der Leib Christi. 1937 NL B 9,4 (6) zu Eph 5,22-33 zusätzlich: \"Heinrich Schlier: ,Kirche im Epheserbrief'''. D D 27 Ähnlich hatte Bonhoeffcr in der Dissertation drei Formen der Aktualiierung der Kirche unterschieden; DBW 1 (SC), 103: \"Die Geistvielheit\", 106: \"Geistgemeinschaft\", 128: \"Die Geisteinheit der Gemeinde\". 216 Der Leib Christi 235 Gemeinschaft m der Einheit. Nur von der Einheit der Gemeinde her ist jeder Einzelne, was er ist, und ist die Gemeinschaft, was sie ist, wie die Gemeinde nur von Christus und seinem Leibe her ist, was sie ist.",
-          "zh": "信徒在會眾中的生活，實質上正是耶穌基督在他們裡面的生命（加拉太書二章20節，羅馬書八章10節，哥林多後書引十三章5節，約翰一書四章15節）。在耶穌基督被釘十字架與得榮耀之身體的契合中，我們有份於基督的受難與榮耀。基督的十字架被壓在會眾的身體之上。會眾在這十字架下所受的一切苦難，都是「基督的受難」。它首先是在洗禮中對十字架之死的被動承受，此後則是基督徒藉由其洗禮的權能所進行的「每日的死亡」（哥林多前書十五章31節）。"
+          "zh": "信徒在會眾中的生活，實質上正是耶穌基督在他們裡面的生命（加拉太書二章20節，羅馬書八章10節，哥林多後書十三章5節，約翰一書四章15節）。在耶穌基督被釘十字架與得榮耀之身體的契合中，我們有份於基督的受難與榮耀。基督的十字架被壓在會眾的身體之上。會眾在這十字架下所受的一切苦難，都是「基督的受難」。它首先是在洗禮中對十字架之死的被動承受，此後則是基督徒藉由其洗禮的權能所進行的「每日的死亡」（哥林多前書十五章31節）。"
         },
         {
           "id": "ch13-p28",
@@ -3258,7 +3258,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p30",
           "de": "Was dem Gesetz im tiefsten zuwider ist, wird hier wahr. Nach dem Gesetz können wir nur die Strafe für unsere eigenen Sünden leiden. Nicht einmal sich selbst zugute vermag hier ein Mensch etwas zu tun oder zu leiden30, wieviel weniger einem anderen zugute, wieviel weniger Christus zugute! Der 28 Ausdrucksweise in Luthers Großem Katechismus (BSLK 653, 34): \"der heilige Geist mit seinem Ampt\". 0 29 1936/37 NL 13 9,6 (7): \"So sehr ist er in uns, daß wir auch für ihn sein können.\" 0 30 Ähnlich: Röm 7,1+--18. Leib Christi, der für uns gegeben ist31, der für unsere Sünde die Strafe erlitt, macht uns frei, ,für Christus' da zu sein, im Tod und im Leiden.",
-          "zh": "此時，我們可以為基督而工作、為基督而受難，這都是為了那為我們成就了一切的祂的益處！這正是基督身體契合中的神蹟與恩典（腓立比書一章29節、二章17節，羅馬書八章35節起，哥林多前書四章10節，哥林多後書引四章10節、五章20節、十三章9節）。雖然耶穌基督已成全了一切和好的、代刑的受難，但祂在大地上的苦難卻並未終結。祂在其恩典中，為這直到祂再臨的末後時期，為祂的會眾留下了一份「受難的剩餘」（Hystereimata），這剩餘仍需被補滿（歌羅西書一章24節）。"
+          "zh": "此時，我們可以為基督而工作、為基督而受難，這都是為了那為我們成就了一切的祂的益處！這正是基督身體契合中的神蹟與恩典（腓立比書一章29節、二章17節，羅馬書八章35節起，哥林多前書四章10節，哥林多後書四章10節、五章20節、十三章9節）。雖然耶穌基督已成全了一切和好的、代刑的受難，但祂在大地上的苦難卻並未終結。祂在其恩典中，為這直到祂再臨的末後時期，為祂的會眾留下了一份「受難的剩餘」（Hystereimata），這剩餘仍需被補滿（歌羅西書一章24節）。"
         },
         {
           "id": "ch13-p31",
@@ -3328,7 +3328,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p44",
           "de": "Vgl. in Hildebrandts Buch \"EST\", 82: \"ich zeige auf den Menschen und spreche: das ist Gott\" -mit Verweis auf M. Luther, De captivitate Babylonica. 1520 (WA 6, 511, 37f): \"Hic homo est deus, hic deus est homo\" (\"dieser Mensch ist Gott, dieser Gott ist Mensch\"). 0 6 Vgl. 1935 DBW 14, 423: \"Gefahr einer idealistisch-doketischen Ekklesiologie: Raum in der Welt wird bestritten ... Scheinleiblichkeit\" (\"doketisch\" hängt mit ÖOXeLV, \"scheinen\", zusammen). 1933 DBW 12, 321 wies Bonhoeffer HegeIs Auffassung der Menschwerdung als die \"genialste Auspragung\" der doketischen Häreie zurück. 242 Teil 11. 221 ger in seine leibliche Nachfolge, und seine Gemeinschaft mit ihnen war jedermann sichtbar.",
-          "zh": "這契合是由道成肉身的耶穌基督自己建立並維繫的，那成了肉身的聖言發出了呼召，創造了這肉身的、有形的契合。蒙召者再也無法隱藏，他們是必須照耀的光，是山上的城，必然會被看見（馬太福音五章13-14節）。在他們的契合之上，有形地矗立著耶穌基督的十字架與受難。為著祂契合的緣故，門徒必須放棄一切，必須受難與受逼迫；然而，恰恰是在逼迫之中，他們在祂的契合裡有形地重又尋回了他們所失去的：弟兄、姐妹、田地與房屋（馬可福音十章28-31節）。跟隨者的會眾在世界面前是彰顯無遺的。"
+          "zh": "這契合是由道成肉身的耶穌基督自己建立並維繫的，那成了肉身的聖言發出了呼召，創造了這肉身的、有形的契合。蒙召者再也無法隱藏，他們是必須照耀的光，是山上的城，必然會被看見（馬太福音五章13-14節）。在他們的契合之上，有形地矗立著耶穌基督的十字架與受難。為著祂契合的緣故，門徒必須放棄一切，必須受難與受逼迫；然而，恰恰是在逼迫之中，他們在祂的契合裡有形地重又尋回了他們所失去的：弟兄、姊妹、田地與房屋（馬可福音十章28-31節）。跟隨者的會眾在世界面前是彰顯無遺的。"
         },
         {
           "id": "ch13-p45",
@@ -3403,7 +3403,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p59",
           "de": "Auch dort, wo die Gemeinde selbst Ämter austeilt, tut sie es ganz unter der Leitung des Heiligen Geistes (Apg. 13,2 u. ö.). Amt und Gemeinde sind gleich ursprünglich im dreieinigen Gott. Die Ämter dienen der Gemeinde, sie haben ihr geistliches Recht allein in diesem Dienst. Darum muß es in verschiedenen Gemeinden verschiedene Ämter, \"Diakonien\" geben, z.B. andere in Jerusalem als in I den paulinischen Missionsgemeinden. Zwar ist die Gliederung von Gott gesetzt, aber ihre Gestalt ist veränderlich und allein dem geistlichen Urteil der Gemeinde selbst unterworfen, die ihre Glieder zum Dienst verordnet.",
-          "zh": "甚至聖靈賜予個人的「屬靈恩賜」，也必須嚴格約束在對會眾的服侍紀律之下，因為上帝不是叫人混亂，乃是叫人安靜（哥林多前書十四章32-33節）。聖靈的有形化彰顯（哥林多前書引十二章7節），恰恰在於一切都是為了會眾的益處而行的。使徒、先知、教師、監督（主教）、執事、長老、治理的與引導的（哥林多前書十二章28節起，以弗所書二章20節、四章11節），皆是會眾的僕人，是基督身體的僕人。他們若蒙召在會眾中履行服侍，其職分便是神聖起源與本質的。唯有會眾能免除他們的服侍。"
+          "zh": "甚至聖靈賜予個人的「屬靈恩賜」，也必須嚴格約束在對會眾的服侍紀律之下，因為上帝不是叫人混亂，乃是叫人安靜（哥林多前書十四章32-33節）。聖靈的有形化彰顯（哥林多前書十二章7節），恰恰在於一切都是為了會眾的益處而行的。使徒、先知、教師、監督（主教）、執事、長老、治理的與引導的（哥林多前書十二章28節起，以弗所書二章20節、四章11節），皆是會眾的僕人，是基督身體的僕人。他們若蒙召在會眾中履行服侍，其職分便是神聖起源與本質的。唯有會眾能免除他們的服侍。"
         },
         {
           "id": "ch13-p60",
@@ -3418,7 +3418,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p62",
           "de": "Im Druck 1937 war dazu angegeben ,,1. Kor. 12,6\" statt Vers 7 -eine der irrtümlichen Stellenangaben, die in diesem Kapitel relativ häufig waren. 0 21 Die Zeugnis aufgabe der eigenen Ordnung (Gestalt) der Gemeinde betont die Barmer Theologische Erklärung von 1934 in der Dritten These, s. Bekenntnisse 1934, 94. 226 Die sichtbare Gemeinde 247 lung des Wortes und der Sakramente. Dabei ist Folgendes zu bedenken22: Immer wird die Verkündigung dem Auftrag und den Gaben der Verkündiger entsprechend eine mannigfaltige und verschiedene sein. Aber ob paulisch oder petrisch oder apollisch oder christisch, in allem muß doch der Eine unzerteilte Christus erkannt werden (1. Kor. 1,11 ff.).",
-          "zh": "（接上文，註：此處包含字詞注釋，修正了1937年版圖書中印錯的經文編號。）宣講必然會根據宣講者的召命與恩賜的不同，而呈現出多樣性與差異性。然而，不論是屬保羅的、屬彼得的、屬亞波羅的，或屬基督的，在一切宣講之中，都必須讓人認出那唯一的、不可分割的基督（哥林多前書一章11節起）。"
+          "zh": "（接上文，註：此處包含字詞註釋，修正了1937年版圖書中印錯的經文編號。）宣講必然會根據宣講者的召命與恩賜的不同，而呈現出多樣性與差異性。然而，不論是屬保羅的、屬彼得的、屬亞波羅的，或屬基督的，在一切宣講之中，都必須讓人認出那唯一的、不可分割的基督（哥林多前書一章11節起）。"
         },
         {
           "id": "ch13-p63",
@@ -3443,7 +3443,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p67",
           "de": "Der Mensch mit seinem ganzen lebendigen Leibesleben gehört zu dem, der um seinetwillen den menschlichen Leib annahm. Der Jünger gehört I in der Nachfolge mit dem Leib Jesu unzertrennlich zusammen. So bezeugt es auch der erste Bericht über die junge Gemeinde in der Apostelgeschichte (2,42 H.; 4,32 H.). \"Sie blieben aber beständig in der Apostel Lehre und in der Gemeinschaft und im Brotbrechen und im Gebet. «27 \"Aber die gläubig waren geworden, waren beisammen und hatten alle Dinge gemeinsam. «28 Es ist lehrreich, daß hier die Gemeinschaft (XOlVWVLU) zw;schen Wort und Abendmahl ihren Ort bekommt.",
-          "zh": "人連同他整個活生生的肉體生命，皆屬於那為了他的緣故而承載了人類身體的祂。在跟隨中，門徒與耶穌的身體是不可分割地聯結在一起的。使徒行傳中關於年輕會眾的第一篇記載也對此做出了見證（使徒行傳二章42節起、四章32節起）。「都恆心遵守使徒的教訓，彼此交接，擘餅，祈禱。」「信的人都在一處，凡物公用。」這極其富有教益：在此處，「契合/交通」被安置在聖言與擘餅之間。"
+          "zh": "人連同他整個活生生的肉體生命，皆屬於那為了他的緣故而承載了人類身體的祂。在跟隨中，門徒與耶穌的身體是不可分割地連結在一起的。使徒行傳中關於年輕會眾的第一篇記載也對此做出了見證（使徒行傳二章42節起、四章32節起）。「都恆心遵守使徒的教訓，彼此交接，擘餅，祈禱。」「信的人都在一處，凡物公用。」這極其富有教益：在此處，「契合/交通」被安置在聖言與擘餅之間。"
         },
         {
           "id": "ch13-p68",
@@ -3463,7 +3463,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p71",
           "de": "Ist es die Vorwegnahme des Tages, an dem alles Volk das Volk Gottes ehren muß? Ist es jene Freundlichkeit Gottes, in der er gerade in Zeiten des Wachstums, des ernsten Kampfes und der Scheidung in Gläubige und Feinde um die Gemeinde einen Ring rein menschlichen Wohlwollens, I menschlicher Anteilnahme an den Geschicken der Gemeinde legt3!, oder ist das Volk, bei dem die Gemeinde Gnade fand, das Volk, das das Hosianna, aber eben nicht das Kreuzige schrie ?32 \"Und der Herr tat hinzu täglich die da selig wurden zur Gemeinde.\" Diese sichtbare Gemeinde der völligen Lebensgemeinschaft bricht herein in die Welt und entreißt ihr ihre Kinder.",
-          "zh": "這一年輕的會眾有形地佇立在所有人的眼前，且——奇妙的是！——「得眾民的喜愛」（使徒行傳二章47節）。這難道是以色列子民的盲目，以致在這完全 the 契合體後面，再也看不見耶穌的十字架了嗎？還是這是那預先嚐到的日子——即萬民終必尊崇上帝子民的日子？抑或是上帝的那種仁慈，在會眾經歷增長、嚴峻鬥爭以及分裂為信徒與仇敵的歷史時期，在會眾周圍環繞起一圈純粹出於人性的好感與對會眾命運的人類同情？又或者，這群讓會眾得其喜愛的民眾，正是那喊著「和散那」卻絕不喊「釘祂十字架」的群眾？"
+          "zh": "還是這是那預先嚐到的日子——即萬民終必尊崇上帝子民的日子？抑或是上帝的那種仁慈，在會眾經歷增長、嚴峻鬥爭以及分裂為信徒與仇敵的歷史時期，在會眾周圍環繞起一圈純粹出於人性的好感與對會眾命運的人類同情？又或者，這群讓會眾得其喜愛的民眾，正是那喊著「和散那」卻絕不喊「釘祂十字架」的群眾？「主將得救的人天天加給他們。」（使徒行傳二章47節）這有形的、完全生活共同體的會眾闖入世界，並從世界手中奪回祂的兒女。"
         },
         {
           "id": "ch13-p72",
@@ -3473,7 +3473,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p73",
           "de": "D 33 Mt 28,20. 250 Teil H. 229 fanste Tun geschieht nun in der Gemeinde. So gilt es für den Leib Christi: Wo ein Glied ist, da ist auch der ganze Leib, und wo der Leib ist, da ist auch das Glied. 34 Es gibt keinen Lebensbereich, in dem sich das Glied dem Leibe entziehen dürfte oder wollte. Wo immer einer ist, was immer einer tut, es geschieht \"im Leib\", in der Gemeinde, \"in Christo\". Das ganze Leben ist \"in Christo\" aufgenommen. Der Christ ist stark oder schwach in Christo (Phi!. 4,13; 2. Kor. 13,4), er arbeitet und müht sich oder er freut sich \"im Herrn\" (Röm. 16,9 u. 12; 1. Kor. 15,58; Phi!. 4,4), er redet und ermahnt in Christo (2. Kor. 2,17; Phi!. 2,1), er übt Gastfreundschaft in Christo (Röm. 16,2), er heiratet in dem Herren (1. Kor. 7,39), er ist im Gefängnis in dem Herrn (Phi!. 1,13 u. 23), er ist ein Sklave in dem Herren (1. Kor. 7,22).",
-          "zh": "因此，對於基督的身體而言適用：哪裡有一個肢體，哪裡便有整個身體；哪裡有身體，哪裡便有該肢體（哥林多前書延十二章12-26節）。不存在任何一個生活領域，是肢體可以或願意脫離身體而獨立的。不論人在何處，不論人做什麼，都是在「身體內」、在會眾中、「在基督裡」發生的。整個生命皆被納入到了「在基督裡」。基督徒的剛強或軟弱是在基督裡（腓立比書四章13節，哥林多後書引十三章4節），他的作工勞苦或喜樂是「在主裡」（羅馬書十六章9、12節，哥林多前書引十五章58節，腓立比書四章4節），他的說話與勸勉是在基督裡（哥林多後書引二章17節，腓立比書二章1節），他實行好客是在基督裡（羅馬書十六章2節），他的結婚是在主裡（哥林多前書引七章39節），他的坐牢是在主裡（腓立比書一章13、23節），他作奴隸是在主裡（哥林多前書引七章22節）。"
+          "zh": "因此，對於基督的身體而言適用：哪裡有一個肢體，哪裡便有整個身體；哪裡有身體，哪裡便有該肢體（哥林多前書十二章12-26節）。不存在任何一個生活領域，是肢體可以或願意脫離身體而獨立的。不論人在何處，不論人做什麼，都是在「身體內」、在會眾中、「在基督裡」發生的。整個生命皆被納入到了「在基督裡」。基督徒的剛強或軟弱是在基督裡（腓立比書四章13節，哥林多後書十三章4節），他的作工勞苦或喜樂是「在主裡」（羅馬書十六章9、12節，哥林多前書十五章58節，腓立比書四章4節），他的說話與勸勉是在基督裡（哥林多後書二章17節，腓立比書二章1節），他實行好客是在基督裡（羅馬書十六章2節），他的結婚是在主裡（哥林多前書七章39節），他的坐牢是在主裡（腓立比書一章13、23節），他作奴隸是在主裡（哥林多前書七章22節）。"
         },
         {
           "id": "ch13-p74",
@@ -3503,7 +3503,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p79",
           "de": "Eberhard Bethge entrüstete sich in einem Brief (5. 10. 1935 an die Eltern von Gerhard Vibrans; So ist es gewesen, 209) über \"den auf der Synode gefallenen Satz: Die Taufe verleiht dem Juden keinerlei gesellschaftliche Rechte oder Ansprüche\". D 37 Wie Philemon dem Onesimus gegenüber ,privilegiert' war, so waren es die Nicht juden im Dritten Reich den Juden gegenüber. In der Gemeinde ieht der eine im andern nicht mehr den Freien oder den Knecht, den Mann oder die Frau, sondern das Glied am Leib Christi. Gewiß heißt dies nicht, daß nun der Knecht nicht mehr Knecht und der Mann nicht mehr Mann sei. Aber es heißt darum noch lange nicht, daß nun weiterhin in der Gemeinde ein jeder daraufhin anzusprechen sei, ob er Jude oder Grieche, Freier oder Knecht ist.",
-          "zh": "這寶是應當被排除的。我們相看，唯獨基於我們是基督身體肢體的身份，亦即基於我們在祂裡面「都成為一了」。猶太人與希臘人、自主的與為奴的、男人與女人，此時作為基督身體之會眾的一部分，站在這契合之中。凡他們共同生活、交談、行事的地方，便有會眾存在，他們便是在基督裡。藉此，他們的契合也得到了決定性的規範與改變。妻子「在主裡」順服丈夫，僕人在服侍主人時是在服侍上帝，主人知道他自己有一位主在天上（歌羅西書三章18節至四章1節），但他們此時卻是「在肉體上和在主裡」的弟兄。"
+          "zh": "這正是應當被排除的。我們相看，唯獨基於我們是基督身體肢體的身份，亦即基於我們在祂裡面「都成為一了」。猶太人與希臘人、自主的與為奴的、男人與女人，此時作為基督身體之會眾的一部分，站在這契合之中。凡他們共同生活、交談、行事的地方，便有會眾存在，他們便是在基督裡。藉此，他們的契合也得到了決定性的規範與改變。妻子「在主裡」順服丈夫，僕人在服侍主人時是在服侍上帝，主人知道他自己有一位主在天上（歌羅西書三章18節至四章1節），但他們此時卻是「在肉體上和在主裡」的弟兄。"
         },
         {
           "id": "ch13-p80",
@@ -3643,7 +3643,7 @@ window.bookDataComplete = {
         {
           "id": "ch13-p107",
           "de": "Neben das Gebot der Arbeit tritt das andere : \" Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagungen vor Gott kund werden\" (Phil. 4,6). Die Christen wissen: \"Es ist aber ein großer Gewinn, wer gottselig ist und lässet sich genügen. Denn wir haben nichts in die Welt gebracht; darum offenbar ist, wir werden auch nichts hinausbringen. Wenn wir aber Nahrung und Kleider haben, so lasset uns genügen. Denn die da reich werden wollen, die fallen in Versuchung und Stricke und viel törichte und schädliche Lüste\" (1. Tim. 6,6-9). So brauchen die Christen die Güter dieser Welt als solche, die \"sich unter den Händen verzehren\" (Kol. 2,22). Sie tun es mit Danksagung und Gebet gegen den Schöpfer aller guten Kreatur (1. Tim. 4,4). Aber sie sind dennoch frei. Sie können satt sein und hungern, übrig haben und Mangel leiden. \"Ich vermag alles durch den, der mich mächtig macht, Christus\" (Phil. 4,12f.).",
-          "zh": "工作的吩咐旁邊，還有另一條吩咐：「應當一無掛慮，只要凡事藉着禱告、祈求，和感謝，將你們所要的告訴上帝。」（腓 4:6）基督徒知道：「然而，敬虔加上知足的心便是大利了；因為我們沒有帶甚麼到世上來，也不能帶甚麼去。只要有衣有食，就當知足。但那些想要發財的人，就陷在迷惑、落在網羅和許多無知有害的私慾裏……」（提前 6:6-9）所以，基督徒使用世上的物品，知道它們「正用的時候就都敗壞了」（西 2:22）。他們向創造一切美好事物的主感謝、禱告，如此使用這些物品（提前 4:4）。然而他們仍然自由。飽足或飢餓、有餘或缺乏，他們都能處之。「我靠着那加給我力量的，凡事都能做。」（腓 4:13）"
+          "zh": "工作的吩咐旁邊，還有另一條吩咐：「應當一無掛慮，只要凡事藉著禱告、祈求，和感謝，將你們所要的告訴上帝。」（腓 4:6）基督徒知道：「然而，敬虔加上知足的心便是大利了；因為我們沒有帶甚麼到世上來，也不能帶甚麼去。只要有衣有食，就當知足。但那些想要發財的人，就陷在迷惑、落在網羅和許多無知有害的私慾裡……」（提前 6:6-9）所以，基督徒使用世上的物品，知道它們「正用的時候就都敗壞了」（西 2:22）。他們向創造一切美好事物的主感謝、禱告，如此使用這些物品（提前 4:4）。然而他們仍然自由。飽足或飢餓、有餘或缺乏，他們都能處之。「我靠著那加給我力量的，凡事都能做。」（腓 4:13）"
         },
         {
           "id": "ch13-p108",
@@ -3704,7 +3704,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p3",
           "de": "Du bringest sie hinein und pflanzest sie auf dem Berge Deines Erbteils, I den Du Herr, Dir zur Wohnung gemacht hast, zu Deinem Heiligtum, Herr, das Deine Hand bereitet hat\" (Ex. 15,11 fU). Das ist Gottes Heiligkeit, daß er sich mitten in der Welt seine Wohnung, sein Heilig1 Formulierungen im Anklang an Vers 19. 0 2 Verse 11-13.17. Das ,,(die Erde verschlang) sie\" in V. 12 bezieht sich auf die Ägypter. In LB Markierungen im Kapitel Ex 15. turn bereitet, und von diesem Heiligtum Gericht und Erlösung ausgehen läßt (Psalm 99 u. ö.). Im Heiligtum aber verbindet sich der Heilige mit seinem Volk. Das geschieht durch Versöhnung, die nirgends anders erlangt wird als im Heiligtum (Lev. 16,16 H.).",
-          "zh": "你將他們引入，栽培在你產業的山上——耶和華啊，就是你為自己預備的住處；主啊，就是你手所建立的聖所。」（出埃及記十五章11-13、17節）。這正是上帝的聖潔：祂在世界之中為自己預備住處與聖所，並讓審判與救贖從這聖所中發出（詩篇九十九篇等）。而在聖所中，那聖者與祂的子民相聯結。這藉由和好而成全，而和好唯獨在聖所中方能獲得（利未記十六章16節起）。"
+          "zh": "「你將他們引入，栽培在你產業的山上——耶和華啊，就是你為自己預備的住處；主啊，就是你手所建立的聖所。」（出埃及記十五章11-13、17節）。這正是上帝的聖潔：祂在世界之中為自己預備住處與聖所，並讓審判與救贖從這聖所中發出（詩篇九十九篇等）。而在聖所中，那聖者與祂的子民相連結。這藉由和好而成全，而和好唯獨在聖所中方能獲得（利未記十六章16節起）。"
         },
         {
           "id": "ch14-p4",
@@ -3714,7 +3714,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p5",
           "de": "Er hat sie selbst erwählt. Er hat sie zur Gemeinde seines Bundes gemacht. Er hat sie im Heiligtum versöhnt und gereinigt. Das Heiligtum aber ist der Tempel, und der Tempel ist der Leib Christi. So ist im Leib Christi der Wille Gottes zu einer heiligen Gemeinde erfüllt. Abgesondert von Welt und Sünde zum Eigentum Gottes gemacht, ist der Leib Christi das Heiligtum Gottes in der Welt. Gott wohnt in ihm mit dem heiligen Geist. Wie geht das zu? Wie schafft sich Gott aus sündigen Menschen eine Gemeinde der Heiligen, die von der Sünde vollkommen getrennt ist? Wie wendet Gott die Anklage der Ungerechtigkeit von sich, wenn er sich mit Sündern verbindet?",
-          "zh": "祂親自揀選了會眾。祂使會眾成為祂立約的會眾。祂在聖所中使她和好並潔淨。而聖所就是聖殿，聖殿就是基督的身體。因此，在基督的身體裡，上帝要建立一個聖潔會眾的旨意得到了成全。基督的身體被從世界與罪惡中分別出來、成為上帝的產業，它正是上帝在世上的聖所。上帝在其中藉由聖靈居住。這是如何發生的？上帝如何從罪人中為自己塑造一個與罪惡完全割裂的聖徒會眾？當上帝與罪人聯結時，祂如何免除對其自身「不義」的指控？"
+          "zh": "祂親自揀選了會眾。祂使會眾成為祂立約的會眾。祂在聖所中使她和好並潔淨。而聖所就是聖殿，聖殿就是基督的身體。因此，在基督的身體裡，上帝要建立一個聖潔會眾的旨意得到了成全。基督的身體被從世界與罪惡中分別出來、成為上帝的產業，它正是上帝在世上的聖所。上帝在其中藉由聖靈居住。這是如何發生的？上帝如何從罪人中為自己塑造一個與罪惡完全割裂的聖徒會眾？當上帝與罪人連結時，祂如何免除對其自身「不義」的指控？"
         },
         {
           "id": "ch14-p6",
@@ -3759,7 +3759,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p14",
           "de": "\"Gott war in Christo und versöhnte die Welt mit sich selbst\" (2. Kor. 5,19ff.). \" Er rechnete ihnen ihre Sünde nicht ZU\" - er trug sie selbst und ertrug dafür den Tod des Sünders. \" Er hat unter uns aufgerichtet das Wort von der Versöhnung. \" Dieses Wort will Glauben finden, Glauben, daß Gott allein gerecht sei und in Jesus unsere Gerechtigkeit geworden sei.",
-          "zh": "「上帝在基督裏，叫世人與自己和好，不將他們的過犯歸到他們身上。」祂親自擔當了他們的罪，為此承受了罪人的死。「並且將這和好的道理託付了我們。」（林後 5:19）這話要人信，相信唯有上帝是義的，祂在耶穌裡已成了我們的義。"
+          "zh": "「上帝在基督裡，叫世人與自己和好，不將他們的過犯歸到他們身上。」祂親自擔當了他們的罪，為此承受了罪人的死。「並且將這和好的道理託付了我們。」（林後 5:19）這話要人信，相信唯有上帝是義的，祂在耶穌裡已成了我們的義。"
         },
         {
           "id": "ch14-p15",
@@ -3769,7 +3769,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p16",
           "de": "Wer sich in Jesu Tod finden wird, findet sich in Gottes alleiniger Gerechtigkeit. \"Denn er hat den, der von keiner Sünde wußte, für uns zur Sünde gemacht, auf daß wir würden die Gerechtigkeit Gottes in ihm\". Der Unschuldige wird getötet, weil er unser sündiges Fleisch trägt, er ist von Gott und der Welt gehaßt und verflucht, zur Sünde gemacht um unseres Fleisches willen. Wir aber finden in seinem Tode Gottes Gerechtigkeit.",
-          "zh": "在耶穌的死中找到自己，就在唯屬上帝的義中找到自己。「上帝使那無罪的，替我們成為罪，好叫我們在他裏面成為上帝的義。」（林後 5:21）無罪者被殺，因為祂擔起我們罪人的血肉之軀。祂被上帝和世界所恨、所咒詛，因我們的血肉之軀成為罪。我們卻在祂的死裡找到上帝的義。"
+          "zh": "在耶穌的死中找到自己，就在唯屬上帝的義中找到自己。「上帝使那無罪的，替我們成為罪，好叫我們在他裡面成為上帝的義。」（林後 5:21）無罪者被殺，因為祂擔起我們罪人的血肉之軀。祂被上帝和世界所恨、所咒詛，因我們的血肉之軀成為罪。我們卻在祂的死裡找到上帝的義。"
         },
         {
           "id": "ch14-p17",
@@ -3784,7 +3784,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p19",
           "de": "Dennoch bleibt die Erinnerung etwas Anderes als die Sache selbst. Wer die Sache selbst verliert, für den gibt es keine Wiederholung. Hier behält der Hebräerbrief recht (6,5 f. und 10,26 f.). Wo das Salz dumm wird, womit soll man salzen? Für die Getauften heißt es : Wisset ihr nicht...? (Röm. 6, 3; 1. Kor. 3,16 und 6,19) und : Haltet euch dafür, daß ihr der Sünde abgestorben seid und lebet Gott in Christo Jesu (Röm. 6,11 )19. Es ist alles geschehen, nicht nur am Kreuz Jesu, sondern auch an euch. Ihr seid von der Sünde getrennt, ihr seid gestorben, ihr seid gerechtfertigt. Damit hat Gott sein Werk vollbracht.",
-          "zh": "然而，記念與那件事本身有別。失去那件事本身的人，無法重新再來。希伯來書在這點上說得對（來 6:5-6；10:26-27）。「鹽若失了味，怎能叫它再鹹呢？」（太 5:13）對已受洗的人，聖經說「豈不知……？」（羅 6:3；林前 3:16、6:19），又說：「這樣，你們向罪也當看自己是死的；向上帝在基督耶穌裏，卻當看自己是活的。」（羅 6:11）一切都已經成就，不只在耶穌的十字架上，也在你們身上。你們已與罪分離，已經死了，已經稱義。上帝完成了祂的工作。"
+          "zh": "然而，記念與那件事本身有別。失去那件事本身的人，無法重新再來。希伯來書在這點上說得對（來 6:5-6；10:26-27）。「鹽若失了味，怎能叫它再鹹呢？」（太 5:13）對已受洗的人，聖經說「豈不知……？」（羅 6:3；林前 3:16、6:19），又說：「這樣，你們向罪也當看自己是死的；向上帝在基督耶穌裡，卻當看自己是活的。」（羅 6:11）一切都已經成就，不只在耶穌的十字架上，也在你們身上。你們已與罪分離，已經死了，已經稱義。上帝完成了祂的工作。"
         },
         {
           "id": "ch14-p20",
@@ -3864,7 +3864,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p35",
           "de": "Vorher vollbrachten sie die schändlichen und \"unfruchtbaren Werke des Fleisches\"33, jetzt wirkt der Geist die Frucht der Heiligung. So dürfen die Christen nicht mehr \"Sünder\" genannt werden, sofern darunter solche verstanden sind, die unter der Gewalt der Sünde leben (&.!-la.n:wAo( verg!. als einzige Ausnahme und Selbstaussage 1. Tim. 1,15), vielmehr, einst waren sie Sünder, Gottlose, Feinde (Rö. 5,8 u. 10; Ga!. 2,15 u. 17), nun aber sind sie die Heiligen um Christi willen. Als Heilige werden sie erinnert und ermahnt zu sein, was sie sind. Nicht das Unmögliche wird gefordert, daß die, die Sünder sind, heilig seien, -das wäre der völlige Rückfall in die Werkerei und Lästerung Christi -, sondern die Heiligen sollen heilig sein; denn sie sind geheiligt in Christus Jesus durch den Heiligen Geist.",
-          "zh": "從前他們行出可恥且「暗昧無益的行為」；如今聖靈則結出成聖的果子。因此，基督徒絕不可再被稱呼為「罪人」， sofern darunter solche verstanden sind, die unter der Gewalt der Sünde leben（約以唯一例外和自我稱謂哥林多前書一章15節相鄰），相反地，他們從前曾是罪人、不虔敬者、仇敵（羅馬書五章8、10節，加拉太書二章15、17節），如今因著基督的緣故，他們乃是聖徒。作為聖徒，他們被提醒與勸勉去成為他們已是的樣式。這並非要求罪人去成為聖潔，——這是不可能的，且是完全墮回律法主義工作義、以及對基督的審判——，而是要求「聖徒本身」成為聖潔；因為他們在基督耶穌裡藉由聖靈已被聖潔化了。"
+          "zh": "從前他們行出可恥且「暗昧無益的行為」；如今聖靈則結出成聖的果子。因此，基督徒絕不可再被稱呼為「罪人」， 只要這裡所指的，是仍生活在罪的權勢之下的人（參見唯一的例外與自我稱謂：提摩太前書一章15節），相反地，他們從前曾是罪人、不虔敬者、仇敵（羅馬書五章8、10節，加拉太書二章15、17節），如今因著基督的緣故，他們乃是聖徒。作為聖徒，他們被提醒與勸勉去成為他們已是的樣式。這並非要求罪人去成為聖潔，——這是不可能的，且是完全墮回律法主義工作義、以及對基督的審判——，而是要求「聖徒本身」成為聖潔；因為他們在基督耶穌裡藉由聖靈已被聖潔化了。"
         },
         {
           "id": "ch14-p36",
@@ -3894,7 +3894,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p41",
           "de": "Der Christ aber soll wissen, daß auch sein Leib Tempel des Heiligen Geistes ist, der in ihm wohnt (1. Kor. 6,13 H. 40). So eng ist die Gemeinschaft des Leibes des Christen mit Christus, daß er auch mit seinem Leib nicht zugleich der Welt gehören kann. Die Gemeinschaft des Leibes Christi verbietet die Sünde gegen den eigenen Leib. Den Hurer muß der Zom Gottes treffen (Röm. 1,29; l.Kor. 5,1f.41; 7,2; 10,7; 2. Kor. 12,21; Hebr. 12,16; 13,4). Der Christ ist keusch, er gibt seinen Leib ganz in den Dienst des Leibes Christi. Er weiß, daß mit dem Leiden und Sterben des Leibes Christi am Kreuz auch sein Leib getroffen und dem Tode anheim gegeben ist.",
-          "zh": "然而，基督徒應當知道，他自己的身體也是聖靈的殿，聖靈居住在祂裡面（哥林多前書六章13-19節）。基督徒身體與基督的契合是如此緊密，以致他絕不可能用其身體同時去屬於世界。基督身體的契合，嚴厲禁止對自己身體犯罪。淫亂者必然要遭遇上帝的烈怒（羅馬書一章29節，哥林多前書五章1-2節、七章2節、十章7節，哥林多後書十二章21節，希伯來書十二章16節、十三章4節）。基督徒是貞潔的，他將其身體完全奉獻給基督身體的服侍。他深知，隨著基督的身體在十字架上的受難與死亡， his 身體也同樣受到了打擊並被交付於死亡。"
+          "zh": "然而，基督徒應當知道，他自己的身體也是聖靈的殿，聖靈居住在祂裡面（哥林多前書六章13-19節）。基督徒身體與基督的契合是如此緊密，以致他絕不可能用其身體同時去屬於世界。基督身體的契合，嚴厲禁止對自己身體犯罪。淫亂者必然要遭遇上帝的烈怒（羅馬書一章29節，哥林多前書五章1-2節、七章2節、十章7節，哥林多後書十二章21節，希伯來書十二章16節、十三章4節）。基督徒是貞潔的，他將其身體完全奉獻給基督身體的服侍。他深知，隨著基督的身體在十字架上的受難與死亡， 他的身體也同樣受到了打擊並被交付於死亡。"
         },
         {
           "id": "ch14-p42",
@@ -3949,17 +3949,17 @@ window.bookDataComplete = {
         {
           "id": "ch14-p52",
           "de": "Ich lebe vor dem Angesicht Gottes, ich lebe vor seinem Richterstuhl in seiner Gnade; ich lebe in seiner Huld, in seinem Licht, in seiner Liebe; ich bin vollkommen erlöst von allen meinen Sünden; es steht in dem Schuldbuch nichts mehr offen oder unbezahlt. Das Gesetz fordert nichts mehr von mir, es treibt mich nicht mehr, es verdammt mich nicht mehr. Ich bin gerecht vor meinem Gott, wie er gerecht ist; heilig und vollkommen, wie mein Gott heilig ist, wie mein Vater im Himmel vollkommen ist. Das ganze Wohlgefallen Gottes um faßt mich; es ist mein Grund, worauf ich stehe, mein Obdach, darnnter ich geborgen bin.",
-          "zh": "「我活著，是在上帝的面前活著，在祂的恩典中在祂的審判台前活著；我活在祂的恩寵、祂光、祂的愛中；我已從我一切的罪中完全被贖出來；在債務簿上再也沒有任何未結清或未償付的款項。律法不再向我索要任何東西，它不再催逼我，不再定我的罪。我在我的上帝面前是公義的，正如祂是公義的一樣；我是聖潔與完美的，正如我的上帝是聖潔的一樣，正如我的天父是完美的一樣。上帝全部的喜悅環抱著我；這是我立足的根基， my 避難所，我藏身其下。"
+          "zh": "「我活著，是在上帝的面前活著，在祂的恩典中在祂的審判台前活著；我活在祂的恩寵、祂的光、祂的愛中；我已從我一切的罪中完全被贖出來；在債務簿上再也沒有任何未結清或未償付的款項。律法不再向我索要任何東西，它不再催逼我，不再定我的罪。我在我的上帝面前是公義的，正如祂是公義的一樣；我是聖潔與完美的，正如我的上帝是聖潔的一樣，正如我的天父是完美的一樣。上帝全部的喜悅環抱著我；這是我立足的根基， 我的避難所，我藏身其下。"
         },
         {
           "id": "ch14-p53",
           "de": "Die ganze Seligkeit Gottes, alle seine Ruhe hebt und trägt mich; darin atme ich auf und befinde mich darin ewig wohl. Sünde habe ich nicht mehr und tue ich nicht mehr; ich weiß mit gutem Gewissen, daß ich in Gottes Wegen bin und seinen Willen tue, daß ich ganz nach seinem Willen bin, -ich gehe oder stehe, ich sitze oder liege, ich wache oder schlafe. Auch was ich denke oder rede, ist nach seinem Willen. Wo ich mich befinde, es sei draußen oder daheim, es ist nach seinem gnädigen Willen. Ich bin ihm angenehm, es sei, daß ich wirke oder ruhe. Meine Schuld ist auf ewig ausgetilgt, und neue Schulden, die nicht sollten ausgetilgt sein, kann ich nicht mehr machen.",
-          "zh": "上帝全部的福樂、祂所有的安息提升並托住我；在其中我深呼吸，在其中我永遠安舒。我再也沒有罪，也再不犯罪；我以良心知道，我行在上帝的道路上，行祂的旨意，我全然符合祂的旨意——不論我是行是止、是坐是臥、是醒是睡。甚至我所思所言，也皆符合祂的旨意。不論我身在何處，是在外還是在家，皆符合祂恩慈的旨意。不論我是工作還是安息，我都蒙祂悅納。我的債務已被永遠抹除，而那些不應被抹除的新債，我已不再可能欠下。"
+          "zh": "「上帝全部的福樂、祂所有的安息提升並托住我；在其中我深呼吸，在其中我永遠安舒。我再也沒有罪，也再不犯罪；我以良心知道，我行在上帝的道路上，行祂的旨意，我全然符合祂的旨意——不論我是行是止、是坐是臥、是醒是睡。甚至我所思所言，也皆符合祂的旨意。不論我身在何處，是在外還是在家，皆符合祂恩慈的旨意。不論我是工作還是安息，我都蒙祂悅納。我的債務已被永遠抹除，而那些不應被抹除的新債，我已不再可能欠下。"
         },
         {
           "id": "ch14-p54",
           "de": "Ich bin wohlverwahrt in seiner Gnade und kann nicht mehr sündigen. Kein Tod kann mich mehr töten, ich lebe ewig, wie alle Engel Gottes. Auf mich zürnen oder mich schelten wird mein Gott nicht mehr; ich bin für immer erlöst von dem zukünftigen Zorn. Der Arge wird mich nicht mehr antasten, die Welt bekommt mich nie mehr in ihre Stricke. Wer will uns scheiden von der Liebe Gottes? So Gott für uns ist, wer mag wider uns sein?\" (Kohlbrügge).51 51 Der Textabschnitt, aus einer Predigt Friedrich Kohlbrügges (1803-1875), steht in dem von Th. Stiasny herausgegebenen Kohlbrügge-Andachtenbuch \"Quellwasser\", 37, zu Gal 2,20.",
-          "zh": "我在祂的恩典中被妥善保守，再也不能犯罪。沒有死亡能再殺死我，我永遠活著，如同上帝所有的天使一樣。我的上帝絕不會再向我發怒或責備我；我已永遠從未來的烈怒中被救贖出來。那惡者絕不能再碰我，世界絕不能再將我套入其網羅。誰能使我們與上帝的愛隔絕呢？上帝若幫助我們，誰能抵擋我們呢？」（引自科爾布呂熱關於加拉太書二章20節的證道集《泉源》）。"
+          "zh": "「我在祂的恩典中被妥善保守，再也不能犯罪。沒有死亡能再殺死我，我永遠活著，如同上帝所有的天使一樣。我的上帝絕不會再向我發怒或責備我；我已永遠從未來的烈怒中被救贖出來。那惡者絕不能再碰我，世界絕不能再將我套入其網羅。誰能使我們與上帝的愛隔絕呢？上帝若幫助我們，誰能抵擋我們呢？」（引自科爾布呂熱關於加拉太書二章20節的證道集《泉源》）。"
         },
         {
           "id": "ch14-p55",
@@ -4009,7 +4009,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p64",
           "de": "\"Predige das Wort, halte an, die Zeit sei günstig oder ungünstig, strafe, drohe, ermahne mit aller Geduld und Lehre\" (2. Tim. 4,2). Das ist der Beginn der Gemeindezucht. Dabei muß sogleich deutlich sein, daß hier nur Sünden gestraft werden köndem Schlußabschnitt \"Ein kurze Vermahnung zu der Beicht\" (WA 30 I, 238,1 f; BSLK 732, 40-42). -1938, rückblickend auf Finkenwalde, schrieb Bonhoeffer DBW 5 (GL), 96: \"Beichte ist Nachfolge.\" D 61 Binde-und Löseschlüssel, vgl. 1937 DBW 14, 830. -Von hier an bis S. 291 f Ende Anm. 20) sehr genaue Übereinstimmung mit den \"Sätzen\" 8 und 9 über \"Schlüsselgewalt und Gemeindezucht\" 1937 DBW 14, 836-843. 288 Teil H. 266 nen, die offenbar geworden sind.",
-          "zh": "「務要傳道，無論得時不得時，總要專心，並用百般的忍耐、各樣的教訓責備人，警戒人，勸勉人。」（提摩太後書四章2節）這手是會眾紀律的開端。在此同時必須清晰彰顯：在此處唯有那些已經「顯露出來」的罪惡才能受到懲戒。"
+          "zh": "「務要傳道，無論得時不得時，總要專心，並用百般的忍耐、各樣的教訓責備人，警戒人，勸勉人。」（提摩太後書四章2節）這便是會眾紀律的開端。在此同時必須清晰彰顯：在此處唯有那些已經「顯露出來」的罪惡才能受到懲戒。"
         },
         {
           "id": "ch14-p65",
@@ -4044,7 +4044,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p71",
           "de": "\"Ich beschwöre 63 So auch 1937 DBW 14, 838; Mt 18,15: \"deinen Bruder\". -Mit seiner Übersetzung von II Tim 2,26 weicht Bonhoeffer vom \"Nestle\"-Text ab. 0 64 Vgl. I Tim 5,19. 290 Teil H. 268 dich vor Gott und dem Herrn Jesus Christus und den auserwählten Engeln, daß du solches haltest ohne eigenes Vorurteil und nichts tust nach Gunst\" (1. Tim. 5,21); denn nun soll Gottes eigenes Urteil über den Sünder ergehen. Tut dieser aufrichtige Buße, bekennt er öffentlich seine Sünde, so empfängt er die Vergebung aller seiner Sünden im Namen Gottes (cf. 2. Kor. 2,6 ff. 65), beharrt er bei seiner Sünde, so muß ihm die Gemeinde im Namen Gottes seine Sünde behalten.",
-          "zh": "「我在上帝和主耶穌基督並蒙揀選的天使面前囑咐你：要遵守這些話，不可存成見，行事也不可偏心。」（提摩太前書五章21節）；因為此時上帝對罪人的判決應當頒布。罪人若真誠悔改，公開承認他的罪， he 便在上帝的名裡領受了他一切罪過的赦免；他若頑固不化，會眾就必須在上帝的名裡保留他的罪。"
+          "zh": "「我在上帝和主耶穌基督並蒙揀選的天使面前囑咐你：要遵守這些話，不可存成見，行事也不可偏心。」（提摩太前書五章21節）；因為此時上帝對罪人的判決應當頒布。罪人若真誠悔改，公開承認他的罪， 他便在上帝的名裡領受了他一切罪過的赦免；他若頑固不化，會眾就必須在上帝的名裡保留他的罪。"
         },
         {
           "id": "ch14-p72",
@@ -4064,7 +4064,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p75",
           "de": "In alledem bleibt sie Gemeinde derer, deren Heiligung allein Christus ist (1. Kor. 1,30) und die dem Tag der Wiederkunft entgegengeht. 19) Jenseits aller Gemeindezuchtübung, die immer im Dienst der Barmherzigkeit steht, selbst über die Auslieferung des hartnäckigen Sünders an den Satan hinaus, kennt das Neue Testament als furchtbarste Strafe die Verfluchung, das Anathema. Sie ist nicht mehr verbunden mit dem Heilszweck. Sie tritt als Vorwegnahme des göttlichen Urteils auf. Im Alten Testament entspricht ihr der \"Cherem\"\", der an Gottlosen vollstreckt wird . .Er bedeutet definitive Absonderung von der Gemeinde, der Gebannte wird getötet.",
-          "zh": "在一切事上，她依然是那些唯獨以基督為其成聖（哥林多前書一章30節）的人的會眾，並向著主再來的日子前行。（註：此處包含神學注釋，指出在一切為著憐憫服務的會眾紀律之外，甚至在將頑固罪人交給撒但之外，新約聖經所知道的最可怕懲罰乃是「詛咒」，它已不再包含挽回的目的，而是末世審判的提前宣示）。"
+          "zh": "在一切事上，她依然是那些唯獨以基督為其成聖（哥林多前書一章30節）的人的會眾，並向著主再來的日子前行。（註：此處包含神學註釋，指出在一切為著憐憫服務的會眾紀律之外，甚至在將頑固罪人交給撒但之外，新約聖經所知道的最可怕懲罰乃是「詛咒」，它已不再包含挽回的目的，而是末世審判的提前宣示）。"
         },
         {
           "id": "ch14-p76",
@@ -4089,7 +4089,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p80",
           "de": "Die Lehrzucht setzt also bereits vor der Berufung ins Lehramt ein. An der äußersten Gewissenhaftigkeit hängt hier Leben und Tod von Gemeinden. Die Lehrzucht aber hat mit der Berufung ins Lehramt kein Ende, vielmehr erst ihren Anfang. In unaufhörlicher Ermahnung muß selbst der bewährte Amtsträger - Timotheus\" -zur Bewahrung der rechten, heilsamen Lehre angehalten werden. Das Lesen der Schrift wird ihm dafür besonders nahe gelegt. Zu groß ist die Gefahr des Abirrens (2. Tim. 3,10; 3,14; 4,2; 2,15; 1. Tim. 4,13.16; Tit. 1,9; 3,8). Dazu muß aber noch die Ermahnung zum vorb-ildlichen Lebenswandel kommen: \"Habe acht auf dich selbst und auf die Lehre\" (1. Tim. 4,13 U' ; Act. 20,28).",
-          "zh": "因此，教義紀律在召召進入聖職之前就已經開始了。在此處，會眾的生死取決於極致的敬虔審慎。而教義紀律絕不隨著進入聖職而終結，反而只是其開端。在無休止的勸誡中，即使是久經考驗的聖職人員，也必須被督促去持守那正確、健全的教義。為此，研讀聖經被特別委託予他。偏離真道的危險實在是太大了（提摩太後書三章10、14節、四章2節、二章15節，提摩太前書四章13、16節，提多書一章9節、三章8節）。在此之外，還必須加上對活出表率生活樣式的勸勉：「你要謹慎自己和自己的教訓」（提摩太前書四章16節，使徒行傳二十章28節）。"
+          "zh": "因此，教義紀律在呼召進入聖職之前就已經開始了。在此處，會眾的生死取決於極致的敬虔審慎。而教義紀律絕不隨著進入聖職而終結，反而只是其開端。在無休止的勸誡中，即使是久經考驗的聖職人員，也必須被督促去持守那正確、健全的教義。為此，研讀聖經被特別委託予他。偏離真道的危險實在是太大了（提摩太後書三章10、14節、四章2節、二章15節，提摩太前書四章13、16節，提多書一章9節、三章8節）。在此之外，還必須加上對活出表率生活樣式的勸勉：「你要謹慎自己和自己的教訓」（提摩太前書四章16節，使徒行傳二十章28節）。"
         },
         {
           "id": "ch14-p81",
@@ -4134,7 +4134,7 @@ window.bookDataComplete = {
         {
           "id": "ch14-p89",
           "de": "So hat auch 21) Der Unterschied zwischen Paulus und Jakobus besteht darin, daß durch Jakobus der Demut des Glaubens die Möglichkeit des Selbstruhms genommen wird, und daß durch Paulus der Demut des Werkes die Möglichkeit des Selbstruhms entzogen wird. Jakobus will nicht die Gültigkeit des Satzes, daß der Mensch allein durch den Glauben gerechtfertigt werde, bestreiten, sondern er will den Glaubenden selbst von der Gefahr der Sicherheit in seinem Glauben auf das Werk des Gehorsams weisen und ihn damit wahrhaftig demütigen. Paulus wie Jakobus geht es darum, daß der Mensch wahrhaftig aus der Gnade und nicht aus sich selbst lebe.81 78 Mt 7,21. 0 79 1936/37 DBW 14, 618 Anm. 103: \"An der Stelle des guten ,Werkes' [beijakobus] steht bei Paulus dann x(lQJt6\" (\"Frucht\"); vgl.",
-          "zh": "（接上文，註：此處包含神學注釋，深入剖析了保羅與雅各在信心與善工論述上的合一。指出保羅對應雅各書二章17節起，旨在排除人因行律法稱義而生的驕傲，而雅各旨在排除因虛空信心而生的虛假安全感，使人真正謙卑）。"
+          "zh": "（接上文，註：此處包含神學註釋，深入剖析了保羅與雅各在信心與善工論述上的合一。指出保羅對應雅各書二章17節起，旨在排除人因行律法稱義而生的驕傲，而雅各旨在排除因虛空信心而生的虛假安全感，使人真正謙卑）。"
         },
         {
           "id": "ch14-p90",
@@ -4190,7 +4190,7 @@ window.bookDataComplete = {
         {
           "id": "ch15-p3",
           "de": "So ist es das unauflösliche Geheimnis des Menschen vom Anfang her, daß er Geschöpf'ist und doch dem Schöpfer gleich sein soll. Der geschaffene Mensch soll das Bild des ungeschaffenen Gottes tragen. Adam ist, wie Gott'. Nun soll er sein Geheimnis, Geschöpf und doch gottgleich zu sein, dankbar und gehorsam tragen. Es war die Lüge der Schlange, daß sie Adam vor-I hielt, er müsse erst noch 1 LB: \" ... gleich sein sollten dem Ebenbilde ... \"; in dem mit \"gleich\" übersetzten Wort (auf-lf-l6Qcpou) steckt f-I0QCPij, \"Gestalt\". -Zur ,Bildchristologie' vgl. Irenäus (griechischer Kirchenvater, seit 177/1/8 Bischof von Lyon), Adversus haereses IV, 37 Schluß und Demonstratio 22. 0 2 Vgl. Röm 12,2. 0 3 Gen 1,27. 04 Gen 1,31. 298 Teil H. 277 werden wie Gott, und war aus eigner Tat und Entscheidung.5 Da verwarf Adam die Gnade und erwählte die eigne Tat.",
-          "zh": "因此，人從起初起便具有這不可分割的奧秘：他既是「被造物」，卻又應當「與創造主相似」。被造的人應當承載那防被造之上帝的畫像。亞當乃是「如同上帝一般」。此時，他應當以感恩與順從，去承載他那身為被造物卻又與神相似的奧秘。蛇的謊言就在於向亞當宣稱：他必須先通過他自己的作為與抉擇，才能成為「如上帝一般」（創世記三章5節）。於是，亞當拋棄了恩典，揀選了自己的作為。"
+          "zh": "因此，人從起初起便具有這不可分割的奧秘：他既是「被造物」，卻又應當「與創造主相似」。被造的人應當承載那防被造之上帝的畫像。亞當乃是「如同上帝一般」。此時，他應當以感恩與順從，去承載他那身為被造物卻又與神相似的奧秘。蛇的謊言就在於向亞當宣稱：他必須先透過他自己的作為與抉擇，才能成為「如上帝一般」（創世記三章5節）。於是，亞當拋棄了恩典，揀選了自己的作為。"
         },
         {
           "id": "ch15-p4",
@@ -4205,12 +4205,12 @@ window.bookDataComplete = {
         {
           "id": "ch15-p6",
           "de": "Aber Gott wendet sein Auge nicht von seinem verlorenen Geschöpf. Er will in ihm sein Bild zum zweiten Male schaffen. Gott will wieder Wohlgefallen haben an seinem Geschöpf. Er sucht an ihm sein eignes Bild, um es zu lieben. Aber er findet es nicht anders, als indem er selbst aus lauter Barmherzigkeit das Bild und die Gestalt der verlorenen Menschen annimmt. Gott muß dem Menschenbild gleich werden, weil der Mensch dem Bilde Gottes nicht mehr gleich werden kann. Gottes Bild soll im Menschen wiederhergestellt werden. Dabei geht es um ein Ganzes. Nicht daß der Mensch wieder I rechte Gedanken über Gott habe, nicht daß er seine einzelnen Taten wieder unter Gottes Wort stelle, sondern daß er als gische Auslegung von Genesis 1-3, die 1937 in 2. Auflage erschien. 278 Das Bild Christi 299 Ganzheit, als lebendiges Geschöpf Gottes Bild sei, ist das Ziel und die Bestimmung.",
-          "zh": "然而，上帝並未將其視線從祂這迷失的被造物身上移開。祂要在人身上第二次創造祂的畫像。上帝要重新在祂的被造物身上找到喜悅。祂在人身上尋求祂自己的畫像，以便去愛它。然而，祂唯有通過自己出於純粹的憐憫承接這迷失之人的畫像與樣式，方能找到它。上帝必須與「人的畫像」變得相同，因為人已無法再與「上帝的畫像」變得相同。上帝的畫像應當在人身上重新恢復。在此，這關乎一個「整體」。目標與命定不在於人重新獲得關於上帝的正確思想，不在於他將自己零散的行為重新置於上帝的話語之下，而是他作為一個「整體」、作為一個活生生的被造物，本身就是上帝的畫像。"
+          "zh": "然而，上帝並未將其視線從祂這迷失的被造物身上移開。祂要在人身上第二次創造祂的畫像。上帝要重新在祂的被造物身上找到喜悅。祂在人身上尋求祂自己的畫像，以便去愛它。然而，祂唯有透過自己出於純粹的憐憫承接這迷失之人的畫像與樣式，方能找到它。上帝必須與「人的畫像」變得相同，因為人已無法再與「上帝的畫像」變得相同。上帝的畫像應當在人身上重新恢復。在此，這關乎一個「整體」。目標與命定不在於人重新獲得關於上帝的正確思想，不在於他將自己零散的行為重新置於上帝的話語之下，而是他作為一個「整體」、作為一個活生生的被造物，本身就是上帝的畫像。"
         },
         {
           "id": "ch15-p7",
           "de": "Leib, Seele und Geist, die ganze Gestalt des Menschen soll das Bild Gottes auf Erden tragen. Gottes Wohlgefallen ruht allein auf seinem vollendeten Ebenbild. Das Bild entspringt am Leben, am lebendigen Urbild. Gestalt formt sich an Gestalt. Entweder ist es die erdachte Gottesgestalt, an der die menschliche Gestalt sich bildet, oder es ist die wahrhaftige, lebendige Gottesgestalt selbst, die die Menschengestalt zu Gottes Ebenbild prägt. Es muß eine Umgestaltung, eine \"Metamorphose\" (R. 12,2; 2. Kor. 3,18), ein Wandel der Gestalt vor sich gehen, wenn der gefallene Mensch wieder zum Bilde Gottes werden soll.",
-          "zh": "身體、靈魂與心靈，人的整個樣式應當在大地上承載上帝的畫像。上帝的喜悅唯獨安息在祂完美的真像之上。畫像發源於生命，發源於那活生生的原型。樣式乃是照著樣式被塑造成的。人要麼是照著自己杜撰的神明樣式來塑造人類樣式，要麼就是那真實、活生生的上帝樣式本身，將人類樣式烙印為上帝的真像。如果墮落的人要重新成為上帝的畫像，就必須進行一場重塑、一場「變形」（羅馬書延十二章2節，哥林多後書三章18節），進行一場樣式的徹底轉變。"
+          "zh": "身體、靈魂與心靈，人的整個樣式應當在大地上承載上帝的畫像。上帝的喜悅唯獨安息在祂完美的真像之上。畫像發源於生命，發源於那活生生的原型。樣式乃是照著樣式被塑造成的。人要麼是照著自己杜撰的神明樣式來塑造人類樣式，要麼就是那真實、活生生的上帝樣式本身，將人類樣式烙印為上帝的真像。如果墮落的人要重新成為上帝的畫像，就必須進行一場重塑、一場「變形」（羅馬書十二章2節，哥林多後書三章18節），進行一場樣式的徹底轉變。"
         },
         {
           "id": "ch15-p8",
@@ -4265,17 +4265,17 @@ window.bookDataComplete = {
         {
           "id": "ch15-p18",
           "de": "Christus würdigt das Leben nur weniger seiner Nachfolger der engsten Gemeinschaft seines Leidens, des Martyriums. Hier erweist das Leben des Jüngers die tiefste Gleichheit mit der Todesgestalt Jesu Christi. In der öffentlichen Schmach, im Leiden und im Tode um Christi willen gewinnt Christus sichtbare Gestalt in seiner Gemeinde. Es ist aber von der Taufe bis zum Martyrium dasselbe Leiden, derselbe Tod. Es ist die Neuschöpfung des Ebenbildes Gottes durch den Gekreuzigten. Wer in der Gemeinschaft des Menschgewordenen und Gekreuzigten steht, in wem er Gestalt gewonnen hat, der wird auch dem Verklärten und Auferstandenen gleich werden. , Wir werden das Bild des himmlischen Menschen tragen' (1. Kor. 15,49). ,Wir werden ihm gleich sein, denn wir werden I ihn schauen, wie er ist' (1. Joh. 3,212).",
-          "zh": "基督只看中並使祂極少數跟隨者的生命配得那最親密的受難契合——即「殉道」。在此處，門徒的生命彰顯出與耶穌基督之死亡樣式最深沉的相同。在為了基督的緣故而承受的公開恥辱、受難與死亡中，基督在其會眾中有形地贏得了樣式。然而，從洗禮直至殉道，皆是同一個受難、同一個死亡。這正是被釘十字架者對上帝真像的重新創造。凡站在這成了肉身者與被釘十字架者的契合中、凡基督已在其內部贏得了樣式的人，他也將與得榮耀且復活的祂相同。「我們……也必承受天上的形狀。」（哥林多前書十五章49節）。「我們必要與祂相同，因為我們必得見祂的真體。」（約約一書三章2節）。"
+          "zh": "基督只看中並使祂極少數跟隨者的生命配得那最親密的受難契合——即「殉道」。在此處，門徒的生命彰顯出與耶穌基督之死亡樣式最深沉的相同。在為了基督的緣故而承受的公開恥辱、受難與死亡中，基督在其會眾中有形地贏得了樣式。然而，從洗禮直至殉道，皆是同一個受難、同一個死亡。這正是被釘十字架者對上帝真像的重新創造。凡站在這成了肉身者與被釘十字架者的契合中、凡基督已在其內部贏得了樣式的人，他也將與得榮耀且復活的祂相同。「我們……也必承受天上的形狀。」（哥林多前書十五章49節）。「我們必要與祂相同，因為我們必得見祂的真體。」（約翰一書三章2節）。"
         },
         {
           "id": "ch15-p19",
           "de": "Wie das Bild des Gekreuzigten, so wird auch das Bild des Auferstandenen die umgestalten, die es sehen. Wer Christus schaut, der wird in sein Bild hineingezogen, seiner Gestalt gleichgemacht, ja er wird zum Spiegel des göttlichen Bildes. Schon auf dieser Erde wird sich in uns die Herrlichkeit Jesu Christi widerspiegeln. Aus der Todesgestalt des Gekreuzigten, in der wir leben, in Not und Kreuz, wird schon die Klarheit und das Leben des Auferstandenen hervorleuchten, und immer tiefer wird die Umgestaltung zum göttlichen Ebenbild, immer klarer wird das Bild Christi in uns; es ist ein Fortschreiten von Erkenntnis zu Erkenntnis, von Klarheit zu Klarheit, zu immer vollkommenerer Gleichheit mit dem Bilde des Sohnes Gottes.,Wir alle aber, die wir mit unverhülltem Angesicht die Herrlichkeit des Herrn sich in uns spiegeln lassen, werden dadurch in sein Ebenbild umgestaltet von Herrlichkeit zu Herrlichkeit' (2. Kor. 3,18). 13",
-          "zh": "看見復活之主形象的人，要像看見被釘十字架者形象的人一樣，被這形象重新塑造。仰望基督的人被帶入祂的形象，被塑成祂的樣式，甚至成了映照上帝形象的一面鏡子。耶穌基督的榮耀在今世就要在我們裡面反映出來。我們在患難和十字架中活著，帶著被釘者受死的樣式。然而，復活之主的榮光和生命已經要從這受死的樣式中照耀出來。我們被塑成上帝形象的改變愈來愈深，基督的形象在我們裡面也愈來愈清楚。這是從認識到更深的認識，從榮光到更大的榮光，愈來愈完全地與上帝兒子的形象相似。「我們眾人既然敞着臉得以看見主的榮光，好像從鏡子裏返照，就變成主的形狀，榮上加榮……」（林後 3:18）"
+          "zh": "看見復活之主形象的人，要像看見被釘十字架者形象的人一樣，被這形象重新塑造。仰望基督的人被帶入祂的形象，被塑成祂的樣式，甚至成了映照上帝形象的一面鏡子。耶穌基督的榮耀在今世就要在我們裡面反映出來。我們在患難和十字架中活著，帶著被釘者受死的樣式。然而，復活之主的榮光和生命已經要從這受死的樣式中照耀出來。我們被塑成上帝形象的改變愈來愈深，基督的形象在我們裡面也愈來愈清楚。這是從認識到更深的認識，從榮光到更大的榮光，愈來愈完全地與上帝兒子的形象相似。「我們眾人既然敞著臉得以看見主的榮光，好像從鏡子裡返照，就變成主的形狀，榮上加榮……」（林後 3:18）"
         },
         {
           "id": "ch15-p20",
           "de": "Das ist die Einwohnung Jesu Christi in unseren Herzen. Das Leben Jesu Christi ist auf dieser Erde noch nicht zu Ende gebracht. Christus lebt es weiter in dem Leben seiner Nachfolger. Nicht von unserem christlichen Leben, sondern von dem wahrhaftigen Leben Jesu Christi in uns ist nun zu reden., Nun aber lebe nicht ich, sondern Christus lebt in mir' (Gal. 2,20). Der Menschgewordene, der Gekreuzigte, der Verklärte ist in mich eingegangen und lebt mein Leben.,Christus ist mein Leben' (Phil. 1,21).",
-          "zh": "這就是耶穌基督住在我們心裡。耶穌基督在這地上的生命尚未結束。基督在跟隨祂的人身上繼續活出這生命。現在當談的是耶穌基督在我們裡面的真實生命。「現在活着的不再是我，乃是基督在我裏面活着。」（加 2:20）那位道成肉身、被釘十字架又得榮耀的主，進到我裡面，活在我的生命中。「因我活着就是基督。」（腓 1:21）"
+          "zh": "這就是耶穌基督住在我們心裡。耶穌基督在這地上的生命尚未結束。基督在跟隨祂的人身上繼續活出這生命。現在當談的是耶穌基督在我們裡面的真實生命。「現在活著的不再是我，乃是基督在我裡面活著。」（加 2:20）那位道成肉身、被釘十字架又得榮耀的主，進到我裡面，活在我的生命中。「因我活著就是基督。」（腓 1:21）"
         },
         {
           "id": "ch15-p21",
